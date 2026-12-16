@@ -1,0 +1,58 @@
+// Tirador sordo · THINGS IN MOTION of block 4: the saint's day. A great banner of the saint who holds his cathedral in his hands, garlands over the
+// street, long flags on the west towers, confetti and white doves. All of it exists only from f1673. Comments inside code lines are /* */ only.
+import * as THREE from "three";
+import { ramp } from "../../kit/character/motion";
+import { add, canvasTex, fp, ink, metal, rnd } from "../piel_azotada/things";
+import { hump } from "./act";
+import { CUT, END, open, type P3 } from "./layout";
+const PI = Math.PI;
+/** the banner: hangs from two gilded poles at the end of the street; it unrolls on "santo", he winks once and his eyes go up */
+export const BANNER = { x: 0.1, z: 91, top: 17.2, w: 6.2, h: 8.2, f0: 1700, wink: [1721, 1732] as [number, number] };
+/** Saint Chad, the bishop of Lichfield, with the three spires in his hands */
+const saintTex = (wink: boolean) => canvasTex(768, 1024, (x) => {
+  const ell = (cx: number, cy: number, a: number, b: number, c: string, lw = 10) => { x.beginPath(); x.ellipse(cx, cy, a, b, 0, 0, 2 * PI); x.fillStyle = c; x.fill(); if (lw) { x.lineWidth = lw; x.strokeStyle = "#2a1620"; x.stroke(); } };
+  const poly = (p: [number, number][], c: string, lw = 10) => { x.beginPath(); p.forEach(([a, b], i) => x[i ? "lineTo" : "moveTo"](a, b)); x.closePath(); x.fillStyle = c; x.fill(); if (lw) { x.lineWidth = lw; x.strokeStyle = "#2a1620"; x.stroke(); } };
+  x.lineJoin = x.lineCap = "round"; x.fillStyle = "#c3263a"; x.fillRect(0, 0, 768, 1024); x.strokeStyle = "#f2bb3a"; x.lineWidth = 30; x.strokeRect(32, 32, 704, 960); x.lineWidth = 6; x.strokeRect(66, 66, 636, 892);
+  /* rays and halo */
+  for (let i = 0; i < 24; i++) { const a = (i * PI) / 12; poly([[384 + 215 * Math.cos(a - 0.05), 350 + 215 * Math.sin(a - 0.05)], [384 + (i % 2 ? 268 : 300) * Math.cos(a), 350 + (i % 2 ? 268 : 300) * Math.sin(a)], [384 + 215 * Math.cos(a + 0.05), 350 + 215 * Math.sin(a + 0.05)]], "#f2bb3a", 0); }
+  ell(384, 350, 212, 212, "#ffd65a");
+  /* robe and cope */
+  poly([[250, 520], [518, 520], [640, 958], [128, 958]], "#1f8f86"); poly([[330, 520], [438, 520], [470, 958], [298, 958]], "#fff6e0", 8); for (let i = 0; i < 4; i++) { x.fillStyle = "#c3263a"; x.fillRect(372, 800 + i * 38, 24, 24); }
+  /* head, beard, mitre */
+  ell(384, 390, 138, 128, "#fffdfa", 11); x.beginPath(); x.moveTo(262, 410); x.quadraticCurveTo(290, 580, 384, 590); x.quadraticCurveTo(478, 580, 506, 410); x.quadraticCurveTo(470, 480, 384, 470); x.quadraticCurveTo(298, 480, 262, 410); x.fillStyle = "#e9e4ea"; x.fill(); x.lineWidth = 9; x.strokeStyle = "#2a1620"; x.stroke();
+  poly([[262, 312], [250, 190], [384, 74], [518, 190], [506, 312]], "#fffaf0", 11); poly([[262, 312], [257, 262], [511, 262], [506, 312]], "#f2bb3a", 9); x.fillStyle = "#f2bb3a"; x.fillRect(370, 112, 28, 150); x.fillRect(330, 170, 108, 26);
+  /* eyes, brows, smile */
+  x.fillStyle = "#2a1620"; x.strokeStyle = "#2a1620"; x.lineWidth = 11; x.beginPath(); x.ellipse(334, 384, 15, 21, 0, 0, 2 * PI); x.fill(); if (wink) { x.beginPath(); x.arc(434, 394, 24, PI * 1.12, PI * 1.88); x.stroke(); } else { x.beginPath(); x.ellipse(434, 384, 15, 21, 0, 0, 2 * PI); x.fill(); }
+  x.beginPath(); x.moveTo(306, wink ? 340 : 346); x.lineTo(356, wink ? 334 : 342); x.moveTo(412, wink ? 352 : 342); x.lineTo(462, wink ? 356 : 346); x.stroke(); x.beginPath(); x.arc(384, 432, wink ? 44 : 36, 0.12 * PI, 0.88 * PI); x.stroke(); for (const s of [-1, 1]) { x.fillStyle = "rgba(240,110,110,0.45)"; x.beginPath(); x.ellipse(384 + s * 92, 424, 22, 14, 0, 0, 2 * PI); x.fill(); }
+  /* the cathedral in his hands */
+  const C = "#d98a6a", D = "#8a4436"; x.save(); x.translate(384, 770); poly([[-120, 0], [-120, -92], [120, -92], [120, 0]], C, 8); for (const [cx, w, h, t] of [[-92, 56, 120, 80], [92, 56, 120, 80], [0, 64, 150, 104]]) { poly([[cx - w / 2, 0], [cx - w / 2, -h], [cx + w / 2, -h], [cx + w / 2, 0]], C, 8); poly([[cx - w / 2 - 4, -h], [cx, -h - t], [cx + w / 2 + 4, -h]], D, 8); } x.fillStyle = "#3a2030"; for (const cx of [-92, 0, 92]) { x.beginPath(); x.moveTo(cx - 13, -8); x.lineTo(cx - 13, -50); x.quadraticCurveTo(cx - 10, -66, cx, -74); x.quadraticCurveTo(cx + 10, -66, cx + 13, -50); x.lineTo(cx + 13, -8); x.fill(); } x.restore();
+  x.strokeStyle = "#2a1620"; x.lineWidth = 15; for (const s of [-1, 1]) { x.beginPath(); x.moveTo(384 + s * 128, 560); x.quadraticCurveTo(384 + s * 196, 680, 384 + s * 122, 766); x.stroke(); ell(384 + s * 118, 770, 22, 20, "#fffdfa", 8); } });
+const flagTex = () => canvasTex(256, 1024, (x) => { x.fillStyle = "#2f5f9a"; x.fillRect(0, 0, 256, 1024); x.fillStyle = "#fffaf0"; x.fillRect(0, 0, 128, 1024); x.strokeStyle = "#f2bb3a"; x.lineWidth = 18; x.strokeRect(9, 9, 238, 1006); for (let i = 0; i < 4; i++) { const y = 150 + i * 240; x.fillStyle = "#c3263a"; x.fillRect(108, y - 70, 40, 140); x.fillRect(58, y - 20, 140, 40); } });
+
+export const mountBlock4 = (root: THREE.Group, bird: () => THREE.Group) => {
+  const G = new THREE.Group(); root.add(G); const q = rnd(1643), gold = metal("#e0ac48", 0.35, 0.4), oak = fp("#7a5236", 0.8);
+  const cloth = (w: number, h: number, map: THREE.Texture) => { const g = new THREE.PlaneGeometry(w, h, 18, 26); g.translate(0, -h / 2, 0); const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map, emissiveMap: map, emissive: "#ffffff", emissiveIntensity: 0.22, side: THREE.DoubleSide, roughness: 0.85 })); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; return m; };
+  /* ---------- the saint ---------- */
+  const A = saintTex(false), W = saintTex(true), B = BANNER, big = cloth(B.w, B.h, A), mat = big.material as THREE.MeshStandardMaterial; big.position.set(B.x, B.top, B.z); G.add(big);
+  for (const s of [-1, 1]) { add(G, new THREE.CylinderGeometry(0.075, 0.1, B.top + 0.9, 10), oak, [B.x + s * (B.w / 2 + 0.12), (B.top + 0.9) / 2, B.z - 0.08]); add(G, new THREE.SphereGeometry(0.2, 14, 10), gold, [B.x + s * (B.w / 2 + 0.12), B.top + 1.0, B.z - 0.08]); } add(G, new THREE.CylinderGeometry(0.06, 0.06, B.w + 0.5, 8), oak, [B.x, B.top + 0.02, B.z - 0.06], 1, [0, 0, PI / 2]);
+  const roll = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, B.w, 16), fp("#a81f32", 0.85)); roll.rotation.z = PI / 2; G.add(roll);
+  const rest = Float32Array.from((big.geometry.attributes.position as THREE.BufferAttribute).array);
+  /* ---------- long flags on the west towers ---------- */
+  const longT = flagTex(), longs = [-1, 1].map((s) => { const m = cloth(2.3, 9.5, longT); m.position.set(s * 7.6, 19.4, -18.75); G.add(m); add(G, new THREE.CylinderGeometry(0.05, 0.05, 2.9, 8), gold, [s * 7.6, 19.4, -18.8], 1, [0, 0, PI / 2]); return m; });
+  /* ---------- garlands over the street ---------- */
+  const cols = ["#e54826", "#f2bb3a", "#fffaf0", "#2f8fc1", "#3f9a4a"], tri = new THREE.BufferGeometry(); tri.setAttribute("position", new THREE.BufferAttribute(new Float32Array([-0.24, 0, 0, 0.24, 0, 0, 0, -0.56, 0]), 3)); tri.computeVertexNormals();
+  const lines = [82, 74, 66, 58, 50, 42, 34, 26, 18, 10], per = 19, pen = new THREE.InstancedMesh(tri, new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, roughness: 0.9 }), lines.length * per), spots: { p: P3; a: number }[] = [];
+  lines.forEach((z, j) => { const w = 3.45 + open(z), y = 7.3 + 0.5 * (j % 2), sag = (u: number) => -0.9 * (1 - u * u), cv = new THREE.CatmullRomCurve3(Array.from({ length: 9 }, (_, i) => { const u = -1 + i / 4; return new THREE.Vector3(u * w, y + sag(u), z); })); add(G, new THREE.TubeGeometry(cv, 30, 0.018, 5), oak); for (let i = 0; i < per; i++) { const u = -0.94 + (1.88 * i) / (per - 1), n = j * per + i; spots.push({ p: [u * w, y + sag(u), z], a: i * 0.9 + j }); pen.setColorAt(n, new THREE.Color(cols[(i + j) % 5])); } }); pen.frustumCulled = false; pen.castShadow = true; G.add(pen);
+  /* ---------- confetti and doves ---------- */
+  const N = 1500, conf = new THREE.InstancedMesh(new THREE.PlaneGeometry(0.13, 0.17), new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, roughness: 0.8, emissive: "#ffffff", emissiveIntensity: 0.08 }), N), bits = Array.from({ length: N }, (_, i) => { const z = -24 + 132 * q(); conf.setColorAt(i, new THREE.Color(cols[i % 5])); const x = (q() - 0.5) * (12 + (z < 0 ? 10 : 0)); return { x: z > 88 && Math.abs(x) < 4.2 ? x + 9 * Math.sign(x) : x, y: (z < 0 ? 12 : 5) + 19 * q(), z, v: 0.9 + 0.7 * q(), a: q() * 6, w: 2 + 4 * q() }; }); conf.frustumCulled = false; G.add(conf);
+  const doves = Array.from({ length: 20 }, (_, i) => { const o = bird(); o.traverse((m) => { const s = (m as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined; if (s?.color && !(s as unknown as { isShaderMaterial?: boolean }).isShaderMaterial && s.side !== THREE.BackSide) { const c = s.clone(); if (c.color.getHSL({ h: 0, s: 0, l: 0 }).s < 0.35) c.color.set("#fffdf8"); (m as THREE.Mesh).material = c; } }); G.add(o); const far = i >= 11; o.scale.setScalar(far ? 2.1 : 1.7);
+    return { o, f: far ? 1742 + (i - 11) * 1.5 : 1703 + i * 1.6, p: (far ? [(i % 2 ? 1 : -1) * (3.6 + 2.5 * q()), 12 + 4 * q(), -15 + 3 * q()] : [(q() - 0.5) * 6, 7 + 3 * q(), 84 + 5 * q()]) as P3, v: (far ? [(i % 2 ? 1 : -1) * (3.5 + 5 * q()), 8 + 4 * q(), 5 + 4 * q()] : [(i % 2 ? 1 : -1) * (2.5 + 5 * q()), 6.5 + 3.5 * q(), -2 - 5 * q()]) as P3, a: q() * 6 }; });
+  const X = new THREE.Matrix4(), Q = new THREE.Quaternion(), Eu = new THREE.Euler(), P = new THREE.Vector3(), S = new THREE.Vector3();
+  return { update: (F: number) => { G.visible = F >= CUT.last && F < END; if (!G.visible) return; const t = F / 30;
+    /* it unrolls with a bounce, then breathes in the wind */
+    const k = Math.min(1.04, 0.05 + 0.95 * ramp(F, B.f0, B.f0 + 13) + 0.045 * hump(F, B.f0 + 12, 9)), g = big.geometry.attributes.position as THREE.BufferAttribute; for (let i = 0; i < g.count; i++) { const x0 = rest[i * 3], y0 = rest[i * 3 + 1], d = -y0 / B.h; g.setXYZ(i, x0, y0 * k, d * (0.26 * Math.sin(x0 * 1.1 + t * 3.2) + 0.16 * Math.sin(y0 * 1.3 - t * 4.1)) + 0.02 * Math.sin(x0 * 5)); } g.needsUpdate = true; big.geometry.computeVertexNormals();
+    const wk = F >= B.wink[0] && F < B.wink[1], map = wk ? W : A; if (mat.map !== map) { mat.map = map; mat.emissiveMap = map; } roll.visible = k < 0.97; roll.position.set(B.x, B.top - B.h * k, B.z); roll.scale.set(Math.max(0.15, 1 - 0.8 * k) * 1.5, 1, Math.max(0.15, 1 - 0.8 * k) * 1.5);
+    longs.forEach((m, j) => { const a = m.geometry.attributes.position as THREE.BufferAttribute; for (let i = 0; i < a.count; i++) { const y = a.getY(i); a.setZ(i, 0.15 + (-y / 9.5) * (0.3 + 0.22 * Math.sin(y * 0.9 + t * 3 + j * 2)) + 0.05 * Math.sin(a.getX(i) * 3 + t * 4)); } a.needsUpdate = true; m.geometry.computeVertexNormals(); });
+    spots.forEach(({ p, a }, i) => { Eu.set(0.35 * Math.sin(t * 4 + a), 0, 0.12 * Math.sin(t * 3 + a * 1.7)); pen.setMatrixAt(i, X.compose(P.set(...p), Q.setFromEuler(Eu), S.setScalar(1))); }); pen.instanceMatrix.needsUpdate = true;
+    const out = 1 - ramp(F, 1786, 1806), up = ramp(F, 1692, 1708), e = (F - 1692) / 30; conf.visible = out > 0.01 && up > 0.01; if (conf.visible) { bits.forEach((b, i) => { Eu.set(t * b.w + b.a, t * b.w * 0.7, b.a); conf.setMatrixAt(i, X.compose(P.set(b.x + 0.5 * Math.sin(t * 1.7 + b.a), b.y - b.v * e + 1.5, b.z), Q.setFromEuler(Eu), S.setScalar(out * up))); }); conf.instanceMatrix.needsUpdate = true; }
+    doves.forEach(({ o, f, p, v, a }) => { const u = (F - f) / 30; o.visible = u > 0 && u < 2.2; if (!o.visible) return; o.position.set(p[0] + v[0] * u, p[1] + v[1] * u, p[2] + v[2] * u); o.rotation.set(-0.5, Math.atan2(v[0], v[2]), 0); const w = 0.25 + 0.95 * Math.sin(F * 1.35 + a); o.children.forEach((m) => { if (m.name === "R") m.rotation.z = w; if (m.name === "L") m.rotation.z = -w; }); }); } }; };

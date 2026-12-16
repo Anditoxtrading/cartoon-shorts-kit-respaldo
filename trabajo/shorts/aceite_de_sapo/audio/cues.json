@@ -1,0 +1,1034 @@
+[
+{
+"f": 0,
+"file": "sfx/clap.wav",
+"db": -5
+},
+{
+"f": 1,
+"file": "sfx/grind.wav",
+"db": -9,
+"pan": 0.2
+},
+{
+"f": 22,
+"file": "sfx/draw.wav",
+"db": -8
+},
+{
+"f": 40,
+"file": "sfx/whoosh_big.wav",
+"db": -9
+},
+{
+"f": 52,
+"file": "sfx/kane.wav",
+"db": -11
+},
+{
+"f": 58,
+"file": "sfx/whoosh.wav",
+"db": -12,
+"pan": 0.3
+},
+{
+"f": 70,
+"file": "sfx/pop.wav",
+"db": -9,
+"pan": 0.3
+},
+{
+"f": 82,
+"file": "sfx/ting.wav",
+"db": -10,
+"pan": 0.2
+},
+{
+"f": 93,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 101,
+"file": "sfx/sheath.wav",
+"db": -9
+},
+{
+"f": 112,
+"file": "sfx/croak.wav",
+"db": -6,
+"pan": -0.2
+},
+{
+"f": 135,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 150,
+"file": "sfx/tock.wav",
+"db": -11,
+"pan": 0.2
+},
+{
+"f": 158,
+"file": "sfx/tock.wav",
+"db": -11,
+"rate": 1.1,
+"pan": 0.2
+},
+{
+"f": 162,
+"file": "sfx/step.wav",
+"db": -12,
+"pan": 0.4,
+"rate": 1.0
+},
+{
+"f": 168,
+"file": "sfx/step.wav",
+"db": -12,
+"pan": 0.4,
+"rate": 1.05
+},
+{
+"f": 174,
+"file": "sfx/step.wav",
+"db": -12,
+"pan": 0.4,
+"rate": 1.1
+},
+{
+"f": 180,
+"file": "sfx/step.wav",
+"db": -12,
+"pan": 0.4,
+"rate": 1.0
+},
+{
+"f": 184,
+"file": "sfx/slide.wav",
+"db": -13
+},
+{
+"f": 197,
+"file": "sfx/boing.wav",
+"db": -8
+},
+{
+"f": 207,
+"file": "sfx/thud.wav",
+"db": -9,
+"rate": 1.4
+},
+{
+"f": 213,
+"file": "sfx/squeak.wav",
+"db": -11
+},
+{
+"f": 218,
+"file": "sfx/plip.wav",
+"db": -9
+},
+{
+"f": 222,
+"file": "sfx/tick.wav",
+"db": -10,
+"rate": 1.0
+},
+{
+"f": 226,
+"file": "sfx/tick.wav",
+"db": -10,
+"rate": 1.05
+},
+{
+"f": 230,
+"file": "sfx/tick.wav",
+"db": -10,
+"rate": 1.1
+},
+{
+"f": 239,
+"file": "sfx/don.wav",
+"db": -7
+},
+{
+"f": 241,
+"file": "sfx/cloth.wav",
+"db": -11,
+"pan": -0.3
+},
+{
+"f": 252,
+"file": "sfx/tock.wav",
+"db": -13,
+"rate": 0.8
+},
+{
+"f": 262,
+"file": "sfx/tock.wav",
+"db": -13,
+"rate": 0.8400000000000001
+},
+{
+"f": 272,
+"file": "sfx/tock.wav",
+"db": -13,
+"rate": 0.8800000000000001
+},
+{
+"f": 282,
+"file": "sfx/tock.wav",
+"db": -13,
+"rate": 0.8
+},
+{
+"f": 299,
+"file": "sfx/step.wav",
+"db": -11,
+"pan": -0.3
+},
+{
+"f": 318,
+"file": "sfx/croak_s.wav",
+"db": -11,
+"pan": 0.2
+},
+{
+"f": 336,
+"file": "sfx/draw.wav",
+"db": -6,
+"pan": -0.1
+},
+{
+"f": 350,
+"file": "sfx/shine.wav",
+"db": -8
+},
+{
+"f": 358,
+"file": "sfx/croak_s.wav",
+"db": -12,
+"rate": 0.9
+},
+{
+"f": 368,
+"file": "sfx/clap.wav",
+"db": -10
+},
+{
+"f": 385,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 399,
+"file": "sfx/whoosh.wav",
+"db": -13,
+"rate": 1.2
+},
+{
+"f": 413,
+"file": "sfx/knock.wav",
+"db": -5,
+"pan": -0.2,
+"rate": 1.0
+},
+{
+"f": 414,
+"file": "sfx/croak_s.wav",
+"db": -11
+},
+{
+"f": 421,
+"file": "sfx/knock.wav",
+"db": -5,
+"pan": -0.2,
+"rate": 1.05
+},
+{
+"f": 429,
+"file": "sfx/knock.wav",
+"db": -5,
+"pan": -0.2,
+"rate": 1.1
+},
+{
+"f": 442,
+"file": "sfx/whoosh_big.wav",
+"db": -10
+},
+{
+"f": 457,
+"file": "sfx/bell.wav",
+"db": -9,
+"rate": 1.3
+},
+{
+"f": 480,
+"file": "sfx/glass_2.wav",
+"db": -11,
+"pan": -0.3
+},
+{
+"f": 496,
+"file": "sfx/glass_3.wav",
+"db": -11,
+"pan": 0.3
+},
+{
+"f": 512,
+"file": "sfx/pop.wav",
+"db": -9,
+"rate": 0.7
+},
+{
+"f": 519,
+"file": "sfx/boing.wav",
+"db": -10,
+"rate": 0.8
+},
+{
+"f": 528,
+"file": "sfx/shine.wav",
+"db": -9
+},
+{
+"f": 545,
+"file": "sfx/squeak.wav",
+"db": -12
+},
+{
+"f": 554,
+"file": "sfx/squeak.wav",
+"db": -13,
+"rate": 0.85
+},
+{
+"f": 563,
+"file": "sfx/plip.wav",
+"db": -9
+},
+{
+"f": 572,
+"file": "sfx/plip.wav",
+"db": -10,
+"rate": 1.2
+},
+{
+"f": 583,
+"file": "sfx/pop.wav",
+"db": -8
+},
+{
+"f": 587,
+"file": "sfx/squish.wav",
+"db": -10
+},
+{
+"f": 596,
+"file": "sfx/squish_lo.wav",
+"db": -11
+},
+{
+"f": 610,
+"file": "sfx/plip.wav",
+"db": -7,
+"rate": 0.9
+},
+{
+"f": 617,
+"file": "sfx/plip.wav",
+"db": -7,
+"rate": 0.9450000000000001
+},
+{
+"f": 624,
+"file": "sfx/plip.wav",
+"db": -7,
+"rate": 0.9900000000000001
+},
+{
+"f": 628,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 630,
+"file": "sfx/plip.wav",
+"db": -7,
+"rate": 0.9
+},
+{
+"f": 636,
+"file": "sfx/slam_s.wav",
+"db": -7
+},
+{
+"f": 638,
+"file": "sfx/ting.wav",
+"db": -8
+},
+{
+"f": 645,
+"file": "sfx/clap.wav",
+"db": -9
+},
+{
+"f": 664,
+"file": "sfx/draw.wav",
+"db": -5
+},
+{
+"f": 682,
+"file": "sfx/unroll.wav",
+"db": -7,
+"pan": 0.2
+},
+{
+"f": 698,
+"file": "sfx/slash.wav",
+"db": -5
+},
+{
+"f": 716,
+"file": "sfx/tock.wav",
+"db": -12
+},
+{
+"f": 730,
+"file": "sfx/tock.wav",
+"db": -12,
+"rate": 1.2
+},
+{
+"f": 741,
+"file": "sfx/slash.wav",
+"db": -5,
+"rate": 1.0
+},
+{
+"f": 745,
+"file": "sfx/don.wav",
+"db": -9,
+"rate": 1.0
+},
+{
+"f": 746,
+"file": "sfx/paper_0.wav",
+"db": -7,
+"pan": 0.2
+},
+{
+"f": 761,
+"file": "sfx/slash.wav",
+"db": -5,
+"rate": 1.06
+},
+{
+"f": 765,
+"file": "sfx/don.wav",
+"db": -9,
+"rate": 1.08
+},
+{
+"f": 766,
+"file": "sfx/paper_1.wav",
+"db": -7,
+"pan": 0.2
+},
+{
+"f": 795,
+"file": "sfx/slash.wav",
+"db": -5,
+"rate": 1.12
+},
+{
+"f": 799,
+"file": "sfx/don.wav",
+"db": -9,
+"rate": 1.16
+},
+{
+"f": 800,
+"file": "sfx/paper_2.wav",
+"db": -7,
+"pan": 0.2
+},
+{
+"f": 803,
+"file": "sfx/slam.wav",
+"db": -14,
+"rate": 0.8
+},
+{
+"f": 805,
+"file": "sfx/flutter.wav",
+"db": -14
+},
+{
+"f": 836,
+"file": "sfx/boing.wav",
+"db": -9,
+"pan": -0.4
+},
+{
+"f": 838,
+"file": "sfx/whoosh_big.wav",
+"db": -12
+},
+{
+"f": 862,
+"file": "sfx/whoosh_big.wav",
+"db": -10,
+"rate": 0.9
+},
+{
+"f": 882,
+"file": "sfx/snow.wav",
+"db": -7,
+"pan": -0.2
+},
+{
+"f": 893,
+"file": "sfx/squeak.wav",
+"db": -12,
+"pan": -0.2
+},
+{
+"f": 911,
+"file": "sfx/sub.wav",
+"db": -6
+},
+{
+"f": 930,
+"file": "sfx/heart.wav",
+"db": -8,
+"rate": 1.0
+},
+{
+"f": 948,
+"file": "sfx/draw.wav",
+"db": -14,
+"rate": 0.8
+},
+{
+"f": 950,
+"file": "sfx/heart.wav",
+"db": -8,
+"rate": 1.05
+},
+{
+"f": 968,
+"file": "sfx/drag.wav",
+"db": -8,
+"pan": 0.15
+},
+{
+"f": 985,
+"file": "sfx/heart.wav",
+"db": -9,
+"rate": 1.0
+},
+{
+"f": 1003,
+"file": "sfx/heart.wav",
+"db": -9,
+"rate": 1.05
+},
+{
+"f": 1018,
+"file": "sfx/don.wav",
+"db": -5,
+"rate": 0.8
+},
+{
+"f": 1030,
+"file": "sfx/shine.wav",
+"db": -9,
+"rate": 0.7
+},
+{
+"f": 1048,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 1056,
+"file": "sfx/slide_down.wav",
+"db": -10,
+"pan": 0.2
+},
+{
+"f": 1067,
+"file": "sfx/whoosh_big.wav",
+"db": -11,
+"pan": 0.3
+},
+{
+"f": 1077,
+"file": "sfx/boing.wav",
+"db": -7,
+"rate": 0.7,
+"pan": 0.3
+},
+{
+"f": 1088,
+"file": "sfx/whoosh.wav",
+"db": -11
+},
+{
+"f": 1100,
+"file": "sfx/squeak.wav",
+"db": -10,
+"rate": 0.7,
+"pan": -0.2
+},
+{
+"f": 1111,
+"file": "sfx/croak_s.wav",
+"db": -11,
+"rate": 0.8,
+"pan": -0.2
+},
+{
+"f": 1124,
+"file": "sfx/gulp.wav",
+"db": -9,
+"pan": -0.2
+},
+{
+"f": 1133,
+"file": "sfx/clap.wav",
+"db": -10
+},
+{
+"f": 1143,
+"file": "sfx/squish.wav",
+"db": -8,
+"pan": 0.2
+},
+{
+"f": 1157,
+"file": "sfx/squish_lo.wav",
+"db": -8
+},
+{
+"f": 1166,
+"file": "sfx/squish.wav",
+"db": -9,
+"rate": 1.1
+},
+{
+"f": 1174,
+"file": "sfx/squish_lo.wav",
+"db": -10,
+"rate": 1.2
+},
+{
+"f": 1186,
+"file": "sfx/whoosh.wav",
+"db": -11
+},
+{
+"f": 1193,
+"file": "sfx/cloth.wav",
+"db": -6
+},
+{
+"f": 1210,
+"file": "sfx/shine.wav",
+"db": -5
+},
+{
+"f": 1222,
+"file": "sfx/whoosh.wav",
+"db": -11
+},
+{
+"f": 1228,
+"file": "sfx/don.wav",
+"db": -8
+},
+{
+"f": 1234,
+"file": "sfx/kane.wav",
+"db": -11
+},
+{
+"f": 1250,
+"file": "sfx/coin_rain.wav",
+"db": -6
+},
+{
+"f": 1256,
+"file": "sfx/coin_0.wav",
+"db": -8,
+"pan": -0.3
+},
+{
+"f": 1268,
+"file": "sfx/coincan_0.wav",
+"db": -8,
+"pan": 0.3
+},
+{
+"f": 1282,
+"file": "sfx/coin_2.wav",
+"db": -9,
+"pan": -0.2
+},
+{
+"f": 1291,
+"file": "sfx/creak.wav",
+"db": -9,
+"pan": -0.3,
+"rate": 1.5
+},
+{
+"f": 1303,
+"file": "sfx/coin_3.wav",
+"db": -8
+},
+{
+"f": 1304,
+"file": "sfx/croak_s.wav",
+"db": -10,
+"pan": -0.3
+},
+{
+"f": 1325,
+"file": "sfx/squeak.wav",
+"db": -12
+},
+{
+"f": 1333,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 1339,
+"file": "sfx/draw.wav",
+"db": -8
+},
+{
+"f": 1352,
+"file": "sfx/clonk.wav",
+"db": -4,
+"rate": 1.0
+},
+{
+"f": 1359,
+"file": "sfx/clonk.wav",
+"db": -4,
+"rate": 1.05
+},
+{
+"f": 1364,
+"file": "sfx/slide_steel.wav",
+"db": -7
+},
+{
+"f": 1366,
+"file": "sfx/whoosh_big.wav",
+"db": -9
+},
+{
+"f": 1402,
+"file": "sfx/brake.wav",
+"db": -8,
+"pan": 0.1
+},
+{
+"f": 1411,
+"file": "sfx/shine.wav",
+"db": -5,
+"pan": 0.3
+},
+{
+"f": 1424,
+"file": "sfx/plip.wav",
+"db": -12
+},
+{
+"f": 1433,
+"file": "sfx/whoosh_big.wav",
+"db": -13,
+"rate": 0.8
+},
+{
+"f": 1452,
+"file": "sfx/slash.wav",
+"db": -8,
+"pan": 0.2
+},
+{
+"f": 1453,
+"file": "sfx/paper_0.wav",
+"db": -6,
+"pan": 0.2
+},
+{
+"f": 1462,
+"file": "sfx/flap_1.wav",
+"db": -11,
+"pan": 0.2
+},
+{
+"f": 1473,
+"file": "sfx/boing.wav",
+"db": -9,
+"pan": -0.2
+},
+{
+"f": 1488,
+"file": "sfx/thud.wav",
+"db": -9
+},
+{
+"f": 1499,
+"file": "sfx/clonk.wav",
+"db": -5,
+"rate": 0.8
+},
+{
+"f": 1510,
+"file": "sfx/clonk.wav",
+"db": -5,
+"rate": 0.8400000000000001
+},
+{
+"f": 1520,
+"file": "sfx/clonk.wav",
+"db": -5,
+"rate": 0.8800000000000001
+},
+{
+"f": 1523,
+"file": "sfx/bell.wav",
+"db": -11,
+"rate": 1.6
+},
+{
+"f": 1547,
+"file": "sfx/grind.wav",
+"db": -9,
+"rate": 0.8,
+"pan": 0.1
+},
+{
+"f": 1566,
+"file": "sfx/squish.wav",
+"db": -10
+},
+{
+"f": 1574,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 1582,
+"file": "sfx/whoosh.wav",
+"db": -11
+},
+{
+"f": 1593,
+"file": "sfx/squish_lo.wav",
+"db": -7,
+"rate": 1.2
+},
+{
+"f": 1599,
+"file": "sfx/croak_s.wav",
+"db": -12,
+"pan": 0.4
+},
+{
+"f": 1603,
+"file": "sfx/squish.wav",
+"db": -9
+},
+{
+"f": 1613,
+"file": "sfx/boing.wav",
+"db": -8,
+"pan": 0.3
+},
+{
+"f": 1619,
+"file": "sfx/bite.wav",
+"db": -4,
+"pan": 0.2,
+"rate": 1.0
+},
+{
+"f": 1628,
+"file": "sfx/bite.wav",
+"db": -4,
+"pan": 0.2,
+"rate": 1.05
+},
+{
+"f": 1631,
+"file": "sfx/gulp.wav",
+"db": -9,
+"pan": 0.3
+},
+{
+"f": 1638,
+"file": "sfx/don.wav",
+"db": -8
+},
+{
+"f": 1653,
+"file": "sfx/squish.wav",
+"db": -10,
+"pan": -0.2
+},
+{
+"f": 1668,
+"file": "sfx/whoosh.wav",
+"db": -12
+},
+{
+"f": 1675,
+"file": "sfx/squish_lo.wav",
+"db": -9,
+"rate": 1.2
+},
+{
+"f": 1681,
+"file": "sfx/squish_lo.wav",
+"db": -9,
+"rate": 1.26
+},
+{
+"f": 1687,
+"file": "sfx/squish_lo.wav",
+"db": -9,
+"rate": 1.32
+},
+{
+"f": 1700,
+"file": "sfx/draw.wav",
+"db": -6
+},
+{
+"f": 1716,
+"file": "sfx/whoosh_big.wav",
+"db": -7,
+"rate": 1.2
+},
+{
+"f": 1719,
+"file": "sfx/slash.wav",
+"db": -2
+},
+{
+"f": 1721,
+"file": "sfx/pop.wav",
+"db": -5
+},
+{
+"f": 1723,
+"file": "sfx/slide.wav",
+"db": -9,
+"rate": 0.7
+},
+{
+"f": 1728,
+"file": "sfx/knock.wav",
+"db": -9,
+"pan": -0.1
+},
+{
+"f": 1735,
+"file": "sfx/ting.wav",
+"db": -10
+},
+{
+"f": 1750,
+"file": "sfx/knock.wav",
+"db": -6,
+"pan": -0.3
+},
+{
+"f": 1752,
+"file": "sfx/croak_s.wav",
+"db": -10,
+"pan": -0.3
+},
+{
+"f": 1762,
+"file": "sfx/slap.wav",
+"db": -8,
+"rate": 1.2
+},
+{
+"f": 1770,
+"file": "sfx/slap.wav",
+"db": -8,
+"rate": 1.26
+},
+{
+"f": 1778,
+"file": "sfx/slap.wav",
+"db": -8,
+"rate": 1.32
+},
+{
+"f": 1788,
+"file": "sfx/clap.wav",
+"db": -9
+},
+{
+"f": 1796,
+"file": "sfx/coin_1.wav",
+"db": -9
+},
+{
+"f": 1806,
+"file": "sfx/jars.wav",
+"db": -8,
+"pan": 0.2
+},
+{
+"f": 1807,
+"file": "sfx/knock.wav",
+"db": -7,
+"pan": 0.2
+},
+{
+"f": 1818,
+"file": "sfx/squish_lo.wav",
+"db": -11
+},
+{
+"f": 1830,
+"file": "sfx/squish.wav",
+"db": -12
+},
+{
+"f": 1843,
+"file": "sfx/sprout.wav",
+"db": -4,
+"pan": -0.1
+},
+{
+"f": 1845,
+"file": "sfx/pop.wav",
+"db": -8
+},
+{
+"f": 1850,
+"file": "sfx/whoosh_big.wav",
+"db": -11
+},
+{
+"f": 1856,
+"file": "sfx/draw.wav",
+"db": -13
+}
+]

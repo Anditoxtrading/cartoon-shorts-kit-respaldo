@@ -1,0 +1,135 @@
+[
+ {
+  "s": 0.0,
+  "e": 2.76,
+  "f0": 0,
+  "f1": 83,
+  "text": "Echó agua sobre la arena delante de una estatua gigante."
+ },
+ {
+  "s": 2.88,
+  "e": 6.6,
+  "f0": 86,
+  "f1": 198,
+  "text": "El capataz estalla en carcajadas, pero el hombre sigue vertiendo."
+ },
+ {
+  "s": 6.6,
+  "e": 12.7,
+  "f0": 198,
+  "f1": 381,
+  "text": "Verás, la estatua pesa cincuenta y ocho toneladas, y ciento setenta y dos hombres deben arrastrarla hasta la tumba."
+ },
+ {
+  "s": 12.76,
+  "e": 16.22,
+  "f0": 383,
+  "f1": 487,
+  "text": "Al principio, la arena seca se amontona frente al trineo como un muro pequeño."
+ },
+ {
+  "s": 16.36,
+  "e": 19.8,
+  "f0": 491,
+  "f1": 594,
+  "text": "Las cuerdas crujen, los hombres gruñen y nada se mueve."
+ },
+ {
+  "s": 19.92,
+  "e": 23.26,
+  "f0": 598,
+  "f1": 698,
+  "text": "El capataz sonríe. «¡Echa toda el agua que quieras, la piedra no se moverá!»"
+ },
+ {
+  "s": 23.52,
+  "e": 26.56,
+  "f0": 706,
+  "f1": 797,
+  "text": "El hombre no dice nada. Solo camina más rápido, con la jarra en la mano."
+ },
+ {
+  "s": 26.74,
+  "e": 30.94,
+  "f0": 802,
+  "f1": 928,
+  "text": "Entonces, poco a poco, el trineo empieza a deslizarse, y los hombres hasta trotan."
+ },
+ {
+  "s": 30.94,
+  "e": 34.42,
+  "f0": 928,
+  "f1": 1033,
+  "text": "Aun así, el capataz sigue riendo, hasta que la cuerda se afloja en sus propias manos."
+ },
+ {
+  "s": 34.68,
+  "e": 37.52,
+  "f0": 1040,
+  "f1": 1126,
+  "text": "Ahora toda la multitud se inclina hacia delante, y nadie dice nada."
+ },
+ {
+  "s": 37.74,
+  "e": 38.18,
+  "f0": 1132,
+  "f1": 1145,
+  "text": "¿Pero por qué?"
+ },
+ {
+  "s": 38.42,
+  "e": 40.4,
+  "f0": 1153,
+  "f1": 1212,
+  "text": "Bueno, la arena seca está hecha de granos sueltos."
+ },
+ {
+  "s": 40.5,
+  "e": 43.26,
+  "f0": 1215,
+  "f1": 1298,
+  "text": "Frente a un trineo, se amontonan en un muro que frena cada tirón."
+ },
+ {
+  "s": 43.36,
+  "e": 46.52,
+  "f0": 1301,
+  "f1": 1396,
+  "text": "Pero un poco de agua pega los granos como un camino firme y liso."
+ },
+ {
+  "s": 46.6,
+  "e": 49.36,
+  "f0": 1398,
+  "f1": 1481,
+  "text": "El trineo rueda encima, y basta la mitad del esfuerzo."
+ },
+ {
+  "s": 49.62,
+  "e": 53.42,
+  "f0": 1489,
+  "f1": 1603,
+  "text": "Demasiada agua hace barro: un ayudante ansioso vacía su cubo, y el trineo se hunde."
+ },
+ {
+  "s": 53.6,
+  "e": 55.24,
+  "f0": 1608,
+  "f1": 1657,
+  "text": "Así que el hombre vuelve a verter con suavidad."
+ },
+ {
+  "s": 55.46,
+  "e": 57.76,
+  "f0": 1664,
+  "f1": 1733,
+  "text": "La estatua cruza la puerta, y la multitud aplaude."
+ },
+ {
+  "s": 58.06,
+  "e": 61.04,
+  "f0": 1742,
+  "f1": 1831,
+  "text": "Y el capataz se queda atrás, arrastrando su cuerda por la arena seca."
+ }
+]

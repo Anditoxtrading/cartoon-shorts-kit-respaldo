@@ -1,0 +1,1045 @@
+[
+ {
+  "f": 0,
+  "file": "../../../sfx_synth/water/splash_small_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.982
+ },
+ {
+  "f": 0,
+  "file": "../../../sfx_synth/impact/boom_soft_03.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.916
+ },
+ {
+  "f": 0,
+  "file": "../../../sfx_synth/water/splash_big_03.wav",
+  "db": -13,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 12,
+  "file": "../../../sfx_synth/wood/creak_low_01.wav",
+  "db": -19,
+  "pan": 0.28,
+  "rate": 0.988
+ },
+ {
+  "f": 20,
+  "file": "../../../sfx_synth/water/jug_glug_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.861
+ },
+ {
+  "f": 25,
+  "file": "../../../sfx_synth/water/splash_small_03.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.91
+ },
+ {
+  "f": 45,
+  "file": "../../../sfx_synth/impact/thud_big_03.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.012
+ },
+ {
+  "f": 51,
+  "file": "../../../sfx_synth/water/splash_small_01.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.978
+ },
+ {
+  "f": 52,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": 0.28,
+  "rate": 0.957
+ },
+ {
+  "f": 78,
+  "file": "gaviota.wav",
+  "db": -28,
+  "pan": 0.28,
+  "rate": 0.891
+ },
+ {
+  "f": 88,
+  "file": "../../../sfx_synth/water/splash_small_02.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.016
+ },
+ {
+  "f": 98,
+  "file": "campana.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.889
+ },
+ {
+  "f": 104,
+  "file": "../../../sfx_synth/wood/creak_low_02.wav",
+  "db": -19,
+  "pan": -0.28,
+  "rate": 1.11
+ },
+ {
+  "f": 111,
+  "file": "../../../sfx_synth/air/whoosh_fast_01.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 1.097
+ },
+ {
+  "f": 125,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": -0.28,
+  "rate": 1.039
+ },
+ {
+  "f": 143,
+  "file": "../../../sfx_synth/air/whoosh_fast_02.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 1.106
+ },
+ {
+  "f": 170,
+  "file": "../../../sfx_synth/ui/pop_up_03.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.871
+ },
+ {
+  "f": 210,
+  "file": "../../../sfx_synth/ui/pop_up_01.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 1.039
+ },
+ {
+  "f": 238,
+  "file": "../../../sfx_synth/air/whoosh_fast_03.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 1.034
+ },
+ {
+  "f": 240,
+  "file": "../../../sfx_synth/ui/pop_up_02.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.937
+ },
+ {
+  "f": 248,
+  "file": "../../../sfx_synth/ui/pop_up_03.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 0.895
+ },
+ {
+  "f": 256,
+  "file": "../../../sfx_synth/ui/pop_up_01.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 1.06
+ },
+ {
+  "f": 280,
+  "file": "../../../sfx_synth/ui/pop_down_02.wav",
+  "db": -17,
+  "pan": 0.28,
+  "rate": 1.058
+ },
+ {
+  "f": 286,
+  "file": "../../../sfx_synth/air/whoosh_slow_03.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.003
+ },
+ {
+  "f": 296,
+  "file": "../../../sfx_synth/impact/boom_soft_01.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 0.874
+ },
+ {
+  "f": 312,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": 0.28,
+  "rate": 1.051
+ },
+ {
+  "f": 324,
+  "file": "../../../sfx_synth/wood/creak_rope_03.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 0.918
+ },
+ {
+  "f": 352,
+  "file": "../../../sfx_synth/wood/creak_low_03.wav",
+  "db": -19,
+  "pan": 0.28,
+  "rate": 0.888
+ },
+ {
+  "f": 358,
+  "file": "gaviota.wav",
+  "db": -28,
+  "pan": -0.28,
+  "rate": 1.081
+ },
+ {
+  "f": 371,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": -0.28,
+  "rate": 1.002
+ },
+ {
+  "f": 373,
+  "file": "../../../sfx_synth/air/whoosh_slow_01.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.007
+ },
+ {
+  "f": 386,
+  "file": "../../../sfx_synth/wood/creak_rope_01.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 1.073
+ },
+ {
+  "f": 403,
+  "file": "../../../sfx_synth/water/splash_small_03.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.005
+ },
+ {
+  "f": 419,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": 0.28,
+  "rate": 1.103
+ },
+ {
+  "f": 443,
+  "file": "../../../sfx_synth/air/whoosh_slow_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.94
+ },
+ {
+  "f": 478,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": -0.28,
+  "rate": 0.9
+ },
+ {
+  "f": 487,
+  "file": "../../../sfx_synth/water/splash_small_01.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.873
+ },
+ {
+  "f": 501,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": 0.28,
+  "rate": 0.977
+ },
+ {
+  "f": 508,
+  "file": "gaviota.wav",
+  "db": -28,
+  "pan": 0.28,
+  "rate": 0.982
+ },
+ {
+  "f": 510,
+  "file": "campana.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.861
+ },
+ {
+  "f": 547,
+  "file": "../../../sfx_synth/air/whoosh_fast_01.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 1.08
+ },
+ {
+  "f": 554,
+  "file": "../../../sfx_synth/impact/boom_soft_02.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.885
+ },
+ {
+  "f": 556,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": 0.28,
+  "rate": 1.051
+ },
+ {
+  "f": 577,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": -0.28,
+  "rate": 1.096
+ },
+ {
+  "f": 596,
+  "file": "../../../sfx_synth/wood/creak_low_01.wav",
+  "db": -19,
+  "pan": -0.28,
+  "rate": 0.974
+ },
+ {
+  "f": 612,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": 0.28,
+  "rate": 1.004
+ },
+ {
+  "f": 630,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": -0.28,
+  "rate": 0.853
+ },
+ {
+  "f": 645,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": 0.28,
+  "rate": 0.94
+ },
+ {
+  "f": 650,
+  "file": "../../../sfx_synth/air/whoosh_fast_02.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.87
+ },
+ {
+  "f": 659,
+  "file": "../../../sfx_synth/wood/creak_rope_02.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 1.048
+ },
+ {
+  "f": 681,
+  "file": "../../../sfx_synth/wood/creak_rope_03.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 0.94
+ },
+ {
+  "f": 687,
+  "file": "../../../sfx_synth/wood/creak_low_02.wav",
+  "db": -19,
+  "pan": 0.28,
+  "rate": 0.971
+ },
+ {
+  "f": 701,
+  "file": "../../../sfx_synth/wood/creak_rope_01.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 0.865
+ },
+ {
+  "f": 715,
+  "file": "../../../sfx_synth/impact/thud_big_01.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.067
+ },
+ {
+  "f": 719,
+  "file": "../../../sfx_synth/ui/pop_down_03.wav",
+  "db": -17,
+  "pan": -0.28,
+  "rate": 1.066
+ },
+ {
+  "f": 737,
+  "file": "../../../sfx_synth/ui/pop_up_02.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 0.962
+ },
+ {
+  "f": 761,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": -0.28,
+  "rate": 0.88
+ },
+ {
+  "f": 768,
+  "file": "../../../sfx_synth/ui/pop_up_03.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.954
+ },
+ {
+  "f": 812,
+  "file": "../../../sfx_synth/air/whoosh_fast_03.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 1.032
+ },
+ {
+  "f": 815,
+  "file": "../../../sfx_synth/wood/creak_rope_02.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 1.067
+ },
+ {
+  "f": 832,
+  "file": "../../../sfx_synth/wood/creak_rope_03.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 0.918
+ },
+ {
+  "f": 836,
+  "file": "../../../sfx_synth/air/whoosh_slow_03.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.035
+ },
+ {
+  "f": 865,
+  "file": "gaviota.wav",
+  "db": -28,
+  "pan": -0.28,
+  "rate": 0.966
+ },
+ {
+  "f": 870,
+  "file": "../../../sfx_synth/water/splash_small_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.962
+ },
+ {
+  "f": 883,
+  "file": "../../../sfx_synth/wood/creak_low_03.wav",
+  "db": -19,
+  "pan": -0.28,
+  "rate": 1.06
+ },
+ {
+  "f": 905,
+  "file": "../../../sfx_synth/water/splash_small_03.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.018
+ },
+ {
+  "f": 924,
+  "file": "../../../sfx_synth/impact/thud_big_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.048
+ },
+ {
+  "f": 932,
+  "file": "../../../sfx_synth/water/pour_trickle_01.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.964
+ },
+ {
+  "f": 938,
+  "file": "../../../sfx_synth/water/jug_glug_03.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.901
+ },
+ {
+  "f": 954,
+  "file": "../../../sfx_synth/water/splash_small_01.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.866
+ },
+ {
+  "f": 957,
+  "file": "../../../sfx_synth/impact/thud_big_03.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.074
+ },
+ {
+  "f": 968,
+  "file": "../../../sfx_synth/water/jug_glug_01.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.057
+ },
+ {
+  "f": 973,
+  "file": "../../../sfx_synth/water/splash_big_01.wav",
+  "db": -13,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 976,
+  "file": "../../../sfx_synth/water/splash_small_02.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.936
+ },
+ {
+  "f": 982,
+  "file": "../../../sfx_synth/water/pour_trickle_02.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.116
+ },
+ {
+  "f": 1002,
+  "file": "../../../sfx_synth/wood/creak_low_01.wav",
+  "db": -19,
+  "pan": 0.28,
+  "rate": 1.124
+ },
+ {
+  "f": 1004,
+  "file": "../../../sfx_synth/water/jug_glug_02.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.878
+ },
+ {
+  "f": 1021,
+  "file": "../../../sfx_synth/water/pour_trickle_03.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.995
+ },
+ {
+  "f": 1030,
+  "file": "../../../sfx_synth/water/splash_small_03.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.096
+ },
+ {
+  "f": 1041,
+  "file": "../../../sfx_synth/water/jug_glug_03.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.029
+ },
+ {
+  "f": 1063,
+  "file": "../../../sfx_synth/wood/creak_low_02.wav",
+  "db": -19,
+  "pan": -0.28,
+  "rate": 0.851
+ },
+ {
+  "f": 1063,
+  "file": "../../../sfx_synth/water/splash_small_01.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.918
+ },
+ {
+  "f": 1080,
+  "file": "../../../sfx_synth/water/jug_glug_01.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.933
+ },
+ {
+  "f": 1095,
+  "file": "../../../sfx_synth/air/whoosh_fast_01.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.883
+ },
+ {
+  "f": 1098,
+  "file": "../../../sfx_synth/impact/thud_big_01.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.111
+ },
+ {
+  "f": 1115,
+  "file": "cubiertos.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 0.851
+ },
+ {
+  "f": 1134,
+  "file": "cubiertos.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 0.945
+ },
+ {
+  "f": 1158,
+  "file": "cubiertos.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 1.13
+ },
+ {
+  "f": 1171,
+  "file": "cubiertos.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 1.017
+ },
+ {
+  "f": 1186,
+  "file": "../../../sfx_synth/ui/pop_up_01.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 0.852
+ },
+ {
+  "f": 1213,
+  "file": "../../../sfx_synth/ui/pop_down_01.wav",
+  "db": -17,
+  "pan": 0.28,
+  "rate": 0.894
+ },
+ {
+  "f": 1235,
+  "file": "../../../sfx_synth/air/whoosh_fast_02.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 0.861
+ },
+ {
+  "f": 1239,
+  "file": "../../../sfx_synth/impact/boom_soft_03.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 0.852
+ },
+ {
+  "f": 1243,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": -0.28,
+  "rate": 1.056
+ },
+ {
+  "f": 1274,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": 0.28,
+  "rate": 0.863
+ },
+ {
+  "f": 1297,
+  "file": "../../../sfx_synth/wood/creak_rope_01.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 1.095
+ },
+ {
+  "f": 1314,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": -0.28,
+  "rate": 0.851
+ },
+ {
+  "f": 1326,
+  "file": "../../../sfx_synth/wood/creak_low_03.wav",
+  "db": -19,
+  "pan": 0.28,
+  "rate": 0.888
+ },
+ {
+  "f": 1347,
+  "file": "../../../sfx_synth/wood/creak_rope_02.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 1.121
+ },
+ {
+  "f": 1351,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": 0.28,
+  "rate": 1.121
+ },
+ {
+  "f": 1380,
+  "file": "../../../sfx_synth/air/whoosh_fast_03.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.856
+ },
+ {
+  "f": 1389,
+  "file": "../../../sfx_synth/water/pour_trickle_01.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.053
+ },
+ {
+  "f": 1391,
+  "file": "../../../sfx_synth/impact/thud_body_02.wav",
+  "db": -17,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1395,
+  "file": "../../../sfx_synth/water/jug_glug_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.027
+ },
+ {
+  "f": 1404,
+  "file": "../../../sfx_synth/impact/thud_body_03.wav",
+  "db": -17,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1412,
+  "file": "../../../sfx_synth/water/splash_small_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.851
+ },
+ {
+  "f": 1416,
+  "file": "../../../sfx_synth/impact/thud_body_01.wav",
+  "db": -17,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1421,
+  "file": "../../../sfx_synth/wood/creak_low_01.wav",
+  "db": -19,
+  "pan": -0.28,
+  "rate": 0.936
+ },
+ {
+  "f": 1428,
+  "file": "../../../sfx_synth/water/pour_trickle_02.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.021
+ },
+ {
+  "f": 1428,
+  "file": "../../../sfx_synth/impact/thud_body_02.wav",
+  "db": -17,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1433,
+  "file": "../../../sfx_synth/water/jug_glug_03.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 0.956
+ },
+ {
+  "f": 1440,
+  "file": "../../../sfx_synth/impact/thud_body_03.wav",
+  "db": -17,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1453,
+  "file": "../../../sfx_synth/impact/thud_body_01.wav",
+  "db": -17,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1461,
+  "file": "../../../sfx_synth/water/splash_small_03.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.009
+ },
+ {
+  "f": 1465,
+  "file": "../../../sfx_synth/impact/thud_body_02.wav",
+  "db": -17,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1470,
+  "file": "../../../sfx_synth/air/whoosh_fast_01.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 1.0
+ },
+ {
+  "f": 1476,
+  "file": "../../../sfx_synth/impact/boom_soft_01.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 1.119
+ },
+ {
+  "f": 1485,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": -0.28,
+  "rate": 0.882
+ },
+ {
+  "f": 1499,
+  "file": "../../../sfx_synth/wood/creak_rope_03.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 0.856
+ },
+ {
+  "f": 1520,
+  "file": "../../../sfx_synth/wood/creak_rope_01.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 0.972
+ },
+ {
+  "f": 1529,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": 0.28,
+  "rate": 0.949
+ },
+ {
+  "f": 1543,
+  "file": "../../../sfx_synth/wood/creak_low_02.wav",
+  "db": -19,
+  "pan": 0.28,
+  "rate": 1.11
+ },
+ {
+  "f": 1551,
+  "file": "../../../sfx_synth/impact/thud_big_02.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.069
+ },
+ {
+  "f": 1555,
+  "file": "../../../sfx_synth/wood/creak_rope_02.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 1.078
+ },
+ {
+  "f": 1571,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": -0.28,
+  "rate": 0.917
+ },
+ {
+  "f": 1585,
+  "file": "../../../sfx_synth/air/whoosh_slow_01.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.021
+ },
+ {
+  "f": 1586,
+  "file": "../../../sfx_synth/wood/creak_rope_03.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 0.951
+ },
+ {
+  "f": 1610,
+  "file": "../../../sfx_synth/wood/creak_low_03.wav",
+  "db": -19,
+  "pan": -0.28,
+  "rate": 0.886
+ },
+ {
+  "f": 1621,
+  "file": "../../../sfx_synth/wood/creak_rope_01.wav",
+  "db": -15,
+  "pan": -0.28,
+  "rate": 0.861
+ },
+ {
+  "f": 1630,
+  "file": "burbuja.wav",
+  "db": -20,
+  "pan": 0.28,
+  "rate": 1.002
+ },
+ {
+  "f": 1647,
+  "file": "../../../sfx_synth/air/whoosh_slow_02.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.064
+ },
+ {
+  "f": 1663,
+  "file": "../../../sfx_synth/impact/boom_soft_02.wav",
+  "db": -18,
+  "pan": -0.28,
+  "rate": 1.06
+ },
+ {
+  "f": 1663,
+  "file": "../../../sfx_synth/water/splash_big_02.wav",
+  "db": -13,
+  "pan": 0,
+  "rate": 1
+ },
+ {
+  "f": 1664,
+  "file": "campana.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 0.852
+ },
+ {
+  "f": 1693,
+  "file": "../../../sfx_synth/water/splash_small_01.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.008
+ },
+ {
+  "f": 1720,
+  "file": "../../../sfx_synth/wood/creak_low_01.wav",
+  "db": -19,
+  "pan": 0.28,
+  "rate": 0.987
+ },
+ {
+  "f": 1724,
+  "file": "vela.wav",
+  "db": -21,
+  "pan": 0.28,
+  "rate": 0.927
+ },
+ {
+  "f": 1733,
+  "file": "gaviota.wav",
+  "db": -28,
+  "pan": 0.28,
+  "rate": 0.917
+ },
+ {
+  "f": 1745,
+  "file": "../../../sfx_synth/water/splash_small_02.wav",
+  "db": -16,
+  "pan": -0.28,
+  "rate": 1.002
+ },
+ {
+  "f": 1750,
+  "file": "../../../sfx_synth/air/whoosh_fast_02.wav",
+  "db": -18,
+  "pan": 0.28,
+  "rate": 0.952
+ },
+ {
+  "f": 1764,
+  "file": "cubiertos.wav",
+  "db": -15,
+  "pan": 0.28,
+  "rate": 1.004
+ },
+ {
+  "f": 1790,
+  "file": "sal.wav",
+  "db": -13,
+  "pan": 0.28,
+  "rate": 1.077
+ },
+ {
+  "f": 1799,
+  "file": "sal.wav",
+  "db": -13,
+  "pan": -0.28,
+  "rate": 0.869
+ },
+ {
+  "f": 1809,
+  "file": "sal.wav",
+  "db": -13,
+  "pan": 0.28,
+  "rate": 1.127
+ },
+ {
+  "f": 1818,
+  "file": "sal.wav",
+  "db": -13,
+  "pan": -0.28,
+  "rate": 1.065
+ },
+ {
+  "f": 1828,
+  "file": "sal.wav",
+  "db": -13,
+  "pan": 0.28,
+  "rate": 0.946
+ },
+ {
+  "f": 1837,
+  "file": "sal.wav",
+  "db": -13,
+  "pan": -0.28,
+  "rate": 1.096
+ },
+ {
+  "f": 1840,
+  "file": "../../../sfx_synth/ui/pop_down_02.wav",
+  "db": -17,
+  "pan": -0.28,
+  "rate": 1.003
+ },
+ {
+  "f": 1846,
+  "file": "../../../sfx_synth/water/splash_small_03.wav",
+  "db": -16,
+  "pan": 0.28,
+  "rate": 1.111
+ }
+]

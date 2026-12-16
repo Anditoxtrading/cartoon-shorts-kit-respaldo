@@ -1,0 +1,8 @@
+- [Rick's Clips stories](ricks-clips-stories.md) — kit at C:\cartoon-kit, topics already used
+- [Check originality on YouTube](originality-check-youtube.md) — search directly before proposing topics
+- [Use cartoon-shorts-kit](use-cartoon-shorts-kit.md) — the correct skill for shorts, not rick-style-short
+- [Recetas por video](recetas-por-video.md) — read the recipes folder before every short, write one after
+- [Vary the world](vary-the-world.md) — no two shorts in a row in the same place/palette; max 5 hashtags
+- [Keep the kit arms](keep-kit-arms.md) — limbs always ink strokes; check shapes for accidental obscene readings
+- [One-word captions](subtitulos-una-palabra.md) — one word at a time; deliver only the captioned video
+- [More realistic sets](more-realistic-sets.md) — photo textures + real relief, no ink on buildings

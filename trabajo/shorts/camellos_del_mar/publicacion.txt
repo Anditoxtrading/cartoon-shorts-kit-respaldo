@@ -1,0 +1,19 @@
+﻿Los camellos que levantaban barcos
+
+¿Llenar dos barcazas de agua para levantar un barco? En el paso de Pampus, cerca de Ámsterdam, los marineros usaban dos enormes cajones de madera para cruzar aguas poco profundas. La clave estaba en lo que hacían después de llenarlos.
+
+El mecanismo está documentado por el Rijksmuseum. La apuesta del capitán y su sombrero son parte de la dramatización.
+
+#Historia #Ingeniería #Curiosidades #Barcos #Zunara
+
+Comentario fijado
+¿Habrías apostado tu sombrero o habrías empezado a descargar los barriles?
+
+Créditos
+Narración aportada por el autor. Música original, efectos sintetizados y sonidos del proyecto. Animación con cartoon-shorts-kit y Three.js.
+Fuente histórica https://www.rijksmuseum.nl/nl/collectie/object/Model-van-een-scheepskameel--a3c48f75369371f4a6e0ba36d17b3dad
+
+Archivos
+camellos_del_mar_es_1080.mp4
+camellos_del_mar_es_miniatura.jpg
+camellos_del_mar_miniatura_limpia.jpg

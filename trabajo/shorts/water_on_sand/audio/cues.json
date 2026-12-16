@@ -1,0 +1,1008 @@
+[
+{
+"f": 0,
+"sfx": "pour trickle",
+"db": -10,
+"seed": 0,
+"max": 0.9
+},
+{
+"f": 28,
+"sfx": "splash small",
+"db": -12,
+"seed": 0
+},
+{
+"f": 30,
+"sfx": "pour trickle",
+"db": -13,
+"seed": 1,
+"max": 0.5
+},
+{
+"f": 44,
+"sfx": "whoosh slow",
+"db": -13,
+"seed": 0
+},
+{
+"f": 99,
+"sfx": "whoosh fast",
+"db": -15,
+"seed": 1
+},
+{
+"f": 116,
+"sfx": "thud body",
+"db": -14,
+"seed": 1,
+"rate": 1.4
+},
+{
+"f": 128,
+"sfx": "thud body",
+"db": -15,
+"seed": 2,
+"rate": 1.5
+},
+{
+"f": 160,
+"sfx": "pour trickle",
+"db": -15,
+"seed": 2,
+"max": 1.2
+},
+{
+"f": 198,
+"sfx": "creak low",
+"db": -10,
+"seed": 0
+},
+{
+"f": 232,
+"sfx": "creak rope",
+"db": -16,
+"seed": 0
+},
+{
+"f": 236,
+"sfx": "whoosh slow",
+"db": -14,
+"seed": 1
+},
+{
+"f": 266,
+"sfx": "creak rope",
+"db": -16,
+"seed": 1
+},
+{
+"f": 270,
+"sfx": "creak low",
+"db": -14,
+"seed": 1
+},
+{
+"f": 300,
+"sfx": "creak rope",
+"db": -16,
+"seed": 2
+},
+{
+"f": 334,
+"sfx": "creak rope",
+"db": -16,
+"seed": 0
+},
+{
+"f": 348,
+"sfx": "whoosh mid",
+"db": -14,
+"seed": 0
+},
+{
+"f": 368,
+"sfx": "creak rope",
+"db": -16,
+"seed": 1
+},
+{
+"f": 404,
+"sfx": "creak low",
+"db": -13,
+"seed": 0
+},
+{
+"f": 424,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 0
+},
+{
+"f": 438,
+"sfx": "creak low",
+"db": -13,
+"seed": 1
+},
+{
+"f": 441,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 1
+},
+{
+"f": 458,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 2
+},
+{
+"f": 472,
+"sfx": "creak low",
+"db": -13,
+"seed": 2
+},
+{
+"f": 475,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 0
+},
+{
+"f": 491,
+"sfx": "creak rope",
+"db": -12,
+"seed": 1
+},
+{
+"f": 492,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 1
+},
+{
+"f": 506,
+"sfx": "creak low",
+"db": -13,
+"seed": 0
+},
+{
+"f": 509,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 2
+},
+{
+"f": 525,
+"sfx": "creak rope",
+"db": -13,
+"seed": 2
+},
+{
+"f": 526,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 0
+},
+{
+"f": 540,
+"sfx": "creak low",
+"db": -13,
+"seed": 1
+},
+{
+"f": 543,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 1
+},
+{
+"f": 560,
+"sfx": "scrape sand",
+"db": -11,
+"seed": 2
+},
+{
+"f": 566,
+"sfx": "thud body",
+"db": -14,
+"seed": 0,
+"rate": 0.8
+},
+{
+"f": 607,
+"sfx": "whoosh slow",
+"db": -14,
+"seed": 2
+},
+{
+"f": 626,
+"sfx": "whoosh fast",
+"db": -16,
+"seed": 0
+},
+{
+"f": 669,
+"sfx": "grain tick",
+"db": -18,
+"seed": 0
+},
+{
+"f": 675,
+"sfx": "grain tick",
+"db": -18,
+"seed": 1
+},
+{
+"f": 681,
+"sfx": "grain tick",
+"db": -18,
+"seed": 2
+},
+{
+"f": 710,
+"sfx": "creak rope",
+"db": -16,
+"seed": 1
+},
+{
+"f": 740,
+"sfx": "step sand",
+"db": -16,
+"seed": 0
+},
+{
+"f": 742,
+"sfx": "pour trickle",
+"db": -12,
+"seed": 0,
+"max": 2.0
+},
+{
+"f": 751,
+"sfx": "step sand",
+"db": -16,
+"seed": 1
+},
+{
+"f": 761,
+"sfx": "step sand",
+"db": -16,
+"seed": 2
+},
+{
+"f": 772,
+"sfx": "step sand",
+"db": -16,
+"seed": 0
+},
+{
+"f": 778,
+"sfx": "jug glug",
+"db": -9,
+"seed": 0
+},
+{
+"f": 802,
+"sfx": "creak low",
+"db": -9,
+"seed": 2
+},
+{
+"f": 849,
+"sfx": "whoosh fast",
+"db": -9,
+"seed": 2
+},
+{
+"f": 852,
+"sfx": "slide wet",
+"db": -12,
+"seed": 0,
+"max": 3.0
+},
+{
+"f": 866,
+"sfx": "thud body",
+"db": -15,
+"seed": 0,
+"rate": 1.3
+},
+{
+"f": 869,
+"sfx": "thud body",
+"db": -15,
+"seed": 1,
+"rate": 1.3
+},
+{
+"f": 872,
+"sfx": "thud body",
+"db": -15,
+"seed": 2,
+"rate": 1.3
+},
+{
+"f": 905,
+"sfx": "step sand",
+"db": -18,
+"seed": 0
+},
+{
+"f": 916,
+"sfx": "step sand",
+"db": -18,
+"seed": 1
+},
+{
+"f": 926,
+"sfx": "step sand",
+"db": -18,
+"seed": 2
+},
+{
+"f": 937,
+"sfx": "step sand",
+"db": -18,
+"seed": 0
+},
+{
+"f": 944,
+"sfx": "creak rope",
+"db": -14,
+"seed": 0
+},
+{
+"f": 960,
+"sfx": "slide wet",
+"db": -13,
+"seed": 1,
+"max": 2.6
+},
+{
+"f": 1001,
+"sfx": "thud big",
+"db": -7,
+"seed": 0
+},
+{
+"f": 1003,
+"sfx": "dust puff",
+"db": -14,
+"seed": 0
+},
+{
+"f": 1012,
+"sfx": "thud body",
+"db": -10,
+"seed": 0
+},
+{
+"f": 1015,
+"sfx": "thud body",
+"db": -10,
+"seed": 1
+},
+{
+"f": 1018,
+"sfx": "thud body",
+"db": -10,
+"seed": 2
+},
+{
+"f": 1036,
+"sfx": "whoosh mid",
+"db": -13,
+"seed": 1
+},
+{
+"f": 1103,
+"sfx": "pop up",
+"db": -20,
+"seed": 0
+},
+{
+"f": 1132,
+"sfx": "grain tick",
+"db": -18,
+"seed": 1
+},
+{
+"f": 1144,
+"sfx": "pour trickle",
+"db": -12,
+"seed": 1,
+"max": 0.4
+},
+{
+"f": 1150,
+"sfx": "whoosh slow",
+"db": -12,
+"seed": 0
+},
+{
+"f": 1156,
+"sfx": "grain tick",
+"db": -15,
+"seed": 0,
+"pan": -0.3
+},
+{
+"f": 1162,
+"sfx": "grain tick",
+"db": -15,
+"seed": 1
+},
+{
+"f": 1168,
+"sfx": "grain tick",
+"db": -15,
+"seed": 2,
+"pan": 0.3
+},
+{
+"f": 1175,
+"sfx": "grain tick",
+"db": -15,
+"seed": 0,
+"pan": -0.3
+},
+{
+"f": 1181,
+"sfx": "grain tick",
+"db": -15,
+"seed": 1
+},
+{
+"f": 1186,
+"sfx": "grain tick",
+"db": -15,
+"seed": 2,
+"pan": 0.3
+},
+{
+"f": 1192,
+"sfx": "grain tick",
+"db": -15,
+"seed": 0,
+"pan": -0.3
+},
+{
+"f": 1198,
+"sfx": "grain tick",
+"db": -15,
+"seed": 1
+},
+{
+"f": 1203,
+"sfx": "grain tick",
+"db": -15,
+"seed": 2,
+"pan": 0.3
+},
+{
+"f": 1205,
+"sfx": "whoosh mid",
+"db": -16,
+"seed": 2
+},
+{
+"f": 1209,
+"sfx": "grain tick",
+"db": -15,
+"seed": 0,
+"pan": -0.3
+},
+{
+"f": 1216,
+"sfx": "pop up",
+"db": -14,
+"seed": 0
+},
+{
+"f": 1222,
+"sfx": "creak low",
+"db": -10,
+"seed": 0
+},
+{
+"f": 1224,
+"sfx": "scrape sand",
+"db": -12,
+"seed": 0
+},
+{
+"f": 1240,
+"sfx": "creak low",
+"db": -10,
+"seed": 1
+},
+{
+"f": 1242,
+"sfx": "scrape sand",
+"db": -12,
+"seed": 1
+},
+{
+"f": 1257,
+"sfx": "creak low",
+"db": -10,
+"seed": 2
+},
+{
+"f": 1259,
+"sfx": "scrape sand",
+"db": -12,
+"seed": 2
+},
+{
+"f": 1262,
+"sfx": "pop up",
+"db": -12,
+"seed": 1
+},
+{
+"f": 1273,
+"sfx": "creak low",
+"db": -10,
+"seed": 0
+},
+{
+"f": 1275,
+"sfx": "scrape sand",
+"db": -12,
+"seed": 0
+},
+{
+"f": 1288,
+"sfx": "creak low",
+"db": -10,
+"seed": 1
+},
+{
+"f": 1290,
+"sfx": "scrape sand",
+"db": -12,
+"seed": 1
+},
+{
+"f": 1319,
+"sfx": "drop plip",
+"db": -10,
+"seed": 0
+},
+{
+"f": 1325,
+"sfx": "drop plip",
+"db": -10,
+"seed": 1
+},
+{
+"f": 1326,
+"sfx": "shimmer glass",
+"db": -15,
+"seed": 0
+},
+{
+"f": 1328,
+"sfx": "grain tick",
+"db": -18,
+"seed": 0
+},
+{
+"f": 1331,
+"sfx": "drop plip",
+"db": -10,
+"seed": 2
+},
+{
+"f": 1334,
+"sfx": "grain tick",
+"db": -18,
+"seed": 1
+},
+{
+"f": 1336,
+"sfx": "drop plip",
+"db": -10,
+"seed": 0
+},
+{
+"f": 1340,
+"sfx": "grain tick",
+"db": -18,
+"seed": 2
+},
+{
+"f": 1346,
+"sfx": "grain tick",
+"db": -18,
+"seed": 0
+},
+{
+"f": 1362,
+"sfx": "shimmer glass",
+"db": -14,
+"seed": 1
+},
+{
+"f": 1374,
+"sfx": "whoosh slow",
+"db": -16,
+"seed": 1
+},
+{
+"f": 1396,
+"sfx": "whoosh mid",
+"db": -12,
+"seed": 0
+},
+{
+"f": 1400,
+"sfx": "slide wet",
+"db": -12,
+"seed": 2,
+"max": 2.8
+},
+{
+"f": 1451,
+"sfx": "pop down",
+"db": -10,
+"seed": 0
+},
+{
+"f": 1489,
+"sfx": "creak rope",
+"db": -14,
+"seed": 0
+},
+{
+"f": 1508,
+"sfx": "step sand",
+"db": -15,
+"seed": 0
+},
+{
+"f": 1519,
+"sfx": "step sand",
+"db": -15,
+"seed": 1
+},
+{
+"f": 1523,
+"sfx": "creak rope",
+"db": -16,
+"seed": 1
+},
+{
+"f": 1529,
+"sfx": "step sand",
+"db": -15,
+"seed": 2
+},
+{
+"f": 1540,
+"sfx": "step sand",
+"db": -15,
+"seed": 0
+},
+{
+"f": 1549,
+"sfx": "whoosh fast",
+"db": -9,
+"seed": 1
+},
+{
+"f": 1552,
+"sfx": "splash big",
+"db": -6,
+"seed": 0
+},
+{
+"f": 1556,
+"sfx": "mud squelch",
+"db": -9,
+"seed": 0
+},
+{
+"f": 1562,
+"sfx": "mud squelch",
+"db": -12,
+"seed": 1
+},
+{
+"f": 1565,
+"sfx": "whoosh slow",
+"db": -12,
+"seed": 2
+},
+{
+"f": 1566,
+"sfx": "splash small",
+"db": -16,
+"seed": 1
+},
+{
+"f": 1571,
+"sfx": "splash small",
+"db": -17,
+"seed": 2
+},
+{
+"f": 1590,
+"sfx": "mud squelch",
+"db": -7,
+"seed": 2
+},
+{
+"f": 1592,
+"sfx": "creak low",
+"db": -9,
+"seed": 1
+},
+{
+"f": 1604,
+"sfx": "thud body",
+"db": -12,
+"seed": 0,
+"rate": 1.0
+},
+{
+"f": 1607,
+"sfx": "thud body",
+"db": -12,
+"seed": 1,
+"rate": 1.05
+},
+{
+"f": 1610,
+"sfx": "thud body",
+"db": -12,
+"seed": 2,
+"rate": 1.1
+},
+{
+"f": 1610,
+"sfx": "whoosh fast",
+"db": -16,
+"seed": 0
+},
+{
+"f": 1613,
+"sfx": "thud body",
+"db": -12,
+"seed": 0,
+"rate": 1.0
+},
+{
+"f": 1616,
+"sfx": "thud body",
+"db": -12,
+"seed": 1,
+"rate": 1.05
+},
+{
+"f": 1619,
+"sfx": "thud body",
+"db": -12,
+"seed": 2,
+"rate": 1.1
+},
+{
+"f": 1622,
+"sfx": "thud body",
+"db": -12,
+"seed": 0,
+"rate": 1.0
+},
+{
+"f": 1625,
+"sfx": "thud body",
+"db": -12,
+"seed": 1,
+"rate": 1.05
+},
+{
+"f": 1634,
+"sfx": "pour trickle",
+"db": -11,
+"seed": 2,
+"max": 1.0
+},
+{
+"f": 1648,
+"sfx": "creak low",
+"db": -9,
+"seed": 2
+},
+{
+"f": 1652,
+"sfx": "slide wet",
+"db": -14,
+"seed": 0,
+"max": 0.4
+},
+{
+"f": 1664,
+"sfx": "whoosh slow",
+"db": -11,
+"seed": 0
+},
+{
+"f": 1666,
+"sfx": "slide wet",
+"db": -16,
+"seed": 1,
+"max": 2.6
+},
+{
+"f": 1667,
+"sfx": "step sand",
+"db": -19,
+"seed": 0
+},
+{
+"f": 1672,
+"sfx": "step sand",
+"db": -19,
+"seed": 1
+},
+{
+"f": 1677,
+"sfx": "step sand",
+"db": -19,
+"seed": 2
+},
+{
+"f": 1679,
+"sfx": "boom soft",
+"db": -8,
+"seed": 0
+},
+{
+"f": 1682,
+"sfx": "step sand",
+"db": -19,
+"seed": 0
+},
+{
+"f": 1687,
+"sfx": "step sand",
+"db": -19,
+"seed": 1
+},
+{
+"f": 1692,
+"sfx": "step sand",
+"db": -19,
+"seed": 2
+},
+{
+"f": 1697,
+"sfx": "step sand",
+"db": -19,
+"seed": 0
+},
+{
+"f": 1702,
+"sfx": "step sand",
+"db": -19,
+"seed": 1
+},
+{
+"f": 1704,
+"sfx": "whoosh mid",
+"db": -14,
+"seed": 1
+},
+{
+"f": 1707,
+"sfx": "step sand",
+"db": -19,
+"seed": 2
+},
+{
+"f": 1711,
+"sfx": "applause hands",
+"db": -9,
+"seed": 0
+},
+{
+"f": 1712,
+"sfx": "step sand",
+"db": -19,
+"seed": 0
+},
+{
+"f": 1717,
+"sfx": "step sand",
+"db": -19,
+"seed": 1
+},
+{
+"f": 1722,
+"sfx": "step sand",
+"db": -19,
+"seed": 2
+},
+{
+"f": 1724,
+"sfx": "applause hands",
+"db": -11,
+"seed": 1
+},
+{
+"f": 1727,
+"sfx": "step sand",
+"db": -19,
+"seed": 0
+},
+{
+"f": 1732,
+"sfx": "step sand",
+"db": -19,
+"seed": 1
+},
+{
+"f": 1737,
+"sfx": "step sand",
+"db": -19,
+"seed": 2
+},
+{
+"f": 1748,
+"sfx": "whoosh slow",
+"db": -12,
+"seed": 1
+},
+{
+"f": 1752,
+"sfx": "step sand",
+"db": -18,
+"seed": 0
+},
+{
+"f": 1760,
+"sfx": "drag rope",
+"db": -12,
+"seed": 0,
+"max": 2.5
+},
+{
+"f": 1773,
+"sfx": "step sand",
+"db": -18,
+"seed": 1
+},
+{
+"f": 1775,
+"sfx": "dust puff",
+"db": -16,
+"seed": 0
+},
+{
+"f": 1790,
+"sfx": "dust puff",
+"db": -16,
+"seed": 1
+},
+{
+"f": 1794,
+"sfx": "step sand",
+"db": -18,
+"seed": 2
+},
+{
+"f": 1815,
+"sfx": "step sand",
+"db": -18,
+"seed": 0
+},
+{
+"f": 1819,
+"sfx": "pour trickle",
+"db": -10,
+"seed": 0,
+"max": 1.3
+}
+]
