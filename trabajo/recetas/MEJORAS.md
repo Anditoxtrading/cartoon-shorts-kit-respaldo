@@ -163,3 +163,4 @@
 - Objetos gigantes (torre de 40 m): nunca filmar desde debajo; se ven solo tablas. Distancia de lado para el gag y macro con fov 32-36 para que un movimiento de 40 cm se lea.
 - Una ola o un efecto con valor «apagado» por defecto debe ser −1, no 0. Barro mate (rugosidad ≥ 0,5) o se lee como agua o hielo.
 - Miniatura: personajes a 3 m de la lente con el gran objeto detrás contra el cielo. Ver recetas/15_rodas.md.
+- Sombreros de las cartas (nota de Andy, Rodas): nada que envuelva la cabeza 360° (capucha, velo, turbante caído). Delante de la cara plana se lee como un cubo negro. Dejar la parte de abajo abierta por delante con LatheGeometry(phiStart, phiLength). Check `faceCover()` en sombreros.ts (R13).

@@ -32,9 +32,12 @@ const diadem = (c: string) => { const g = new THREE.Group(), W = flat(c, 0.6);
   for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.5, 0.03), W); e.position.set(s * 0.12, 0.05, -0.6); e.rotation.z = s * 0.15; g.add(e); }
   g.position.y = 0.1; g.rotation.x = -0.1; return g; };
 /** a mantle drawn up over the head (women) */
-const veil = (c: string, b: string) => { const g = new THREE.Group();
-  g.add(lathe([[0.001, 0.76], [0.36, 0.74], [0.6, 0.52], [0.68, 0.16], [0.7, -0.3], [0.74, -0.62]], flat(c, 0.95)));
-  g.add(lathe([[0.7, -0.62], [0.77, -0.6], [0.77, -0.5], [0.72, -0.5]], flat(b, 0.9)));
+// the crown is closed; the drape round the sides and back is OPEN at the front (+z, towards the lens): a full hood would cover the flat face
+const part = (p: [number, number][], m: THREE.Material, open = 1.15) => new THREE.Mesh(new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), 40, open, Math.PI * 2 - 2 * open), m);
+const veil = (c: string, b: string) => { const g = new THREE.Group(), M = flat(c, 0.95), Bm = flat(b, 0.9); M.side = THREE.DoubleSide; Bm.side = THREE.DoubleSide;
+  g.add(lathe([[0.001, 0.76], [0.36, 0.74], [0.6, 0.52], [0.66, 0.36]], M));
+  g.add(part([[0.66, 0.36], [0.68, 0.16], [0.7, -0.3], [0.74, -0.62]], M));
+  g.add(part([[0.7, -0.62], [0.77, -0.6], [0.77, -0.5], [0.72, -0.5]], Bm));
   g.position.y = 0.06; g.position.z = -0.12; g.rotation.x = -0.2; return g; };
 /** a wide straw sun hat */
 const petasos = (c: string, b: string) => { const g = new THREE.Group(), M = flat(c, 0.95);
@@ -52,3 +55,8 @@ export const headwear = (kind: HatKind, pose: Pose3, cam: V3, o: { color?: strin
   out.position.copy(jt.head).addScaledVector(dir, BIAS); out.scale.setScalar(1 - BIAS / dist);
   out.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), jt.headAxis).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), Math.atan2(dir.x, dir.z)));
   return out; };
+/** R13: how many hat vertices sit in front of the face (towards the lens, +z) at face height: a hat must never cover the flat face */
+export const faceCover = (kind: HatKind) => { const g = MAKE[kind]("#888888", "#444444"); g.updateMatrixWorld(true); let n = 0; const v = new THREE.Vector3();
+  g.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; const pos = m.geometry.getAttribute("position");
+    for (let i = 0; i < pos.count; i++) { v.fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld); if (v.z > 0.25 && v.y > -0.55 && v.y < 0.1 && Math.abs(v.x) < 0.4) n++; } });
+  return n; };

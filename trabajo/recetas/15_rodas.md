@@ -57,3 +57,10 @@ Estado: entregado en la parada 4, pendiente de la aprobación de Andy.
 - `flaw_scan`, con `flaw_meta.json`: se revisaron los eventos que quedan (182 parpadeos, 32 pops); todos son cortes, el hundimiento y la ola, el brillo del mar, la bolsa que pasa de mano y el aplauso.
   - Un fallo real arreglado: la torrecita de la maqueta saltaba a la garra en f306. Ahora viaja con una mezcla durante la subida.
 - Render del máster: 1873 fotogramas en 23 min (~0,75 s por fotograma).
+
+## Después de la entrega
+- Nota de Andy: «hay un personaje con una cubeta negra en la cabeza».
+  - Era el velo de las vecinas n1 y n3: un torno de 360° que cubría la cara.
+  - Se abrió por delante; ahora se ve blanco, enmarcando la cara.
+  - Regla R13 con check `faceCover()`.
+  - Se volvieron a renderizar los 732 fotogramas donde salen esas vecinas.

@@ -1,3 +1,4 @@
+import { faceCover, type HatKind } from "./sombreros";
 // La torre del barro · CHECKS (RULES.md as numbers). Run:
 //   npx esbuild shorts/rodas_barro/checks.ts --bundle --platform=node --outfile=out/checks_rodas.cjs --log-level=error && node out/checks_rodas.cjs
 // Every line says PASS or FAIL; nothing is fixed here.
@@ -52,6 +53,8 @@ line(SHOTS.length - 1 <= 14, "cuts (sheet: 10-14 + the loop)", `${SHOTS.length -
   line(weak.length === 0, "R1 contact shadow strength ≥ 0.55 in every light", weak.length ? weak.join(" ") : Object.entries(SHADOW).map(([k, s]) => `${k} ${s.strength}`).join(", "));
   const src = fs.readFileSync(path.join(process.cwd(), "shorts", "rodas_barro", "film.ts"), "utf8");
   line(/grounded\(ch, a\.S, a\.floor - a\.at\[1\] \+ 0\.03\)/.test(src), "R1 every actor goes through grounded() (blob 3 cm over its floor, silhouette casts)", "film.ts"); }
+{ const kinds: HatKind[] = ["laurel", "cone", "helmet", "diadem", "veil", "petasos"], bad = kinds.filter((k) => faceCover(k) > 0);
+  line(bad.length === 0, "R13 no hat covers the face (nothing in front of the face at face height)", bad.length ? bad.map((k) => `${k} ${faceCover(k)}`).join(", ") : "6 kinds clear"); }
 
 // R8: the lens ≥ 0.3 m from every body; heads to the lens (≤ 0.5 rad)
 { let near = 9, nf = 0, nk = "", head = 0, hf = 0, hk = "";

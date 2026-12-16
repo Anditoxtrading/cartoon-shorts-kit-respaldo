@@ -24,3 +24,7 @@ Cada regla medible tiene su línea PASS/FAIL en `checks.ts`.
 10. **Miniatura con pose y cámara propias** (fotograma 7000), no un fotograma del video.
 11. **Bucle:** el último plano termina en el encuadre y la pose del f0. Checks: salto de cámara < 0,25 m; reparto a < 8 cm.
 12. **Lo aprobado no se toca:** el encuadre del f0 (gancho) y el de la foto del barro (9101, final del plano L).
+13. **Ningún sombrero tapa la cara (nota del autor al ver el video):** «hay un personaje con una cubeta negra en la cabeza».
+    - El velo de las vecinas era una capucha cerrada de 360°. Delante de la cara plana se veía como un cubo negro.
+    - Ahora la corona es cerrada y la caída queda abierta por delante (±66°), con doble cara.
+    - Check: ningún vértice de ningún sombrero queda delante de la cara (z > 0,25, y < 0,1, |x| < 0,4).
