@@ -7,3 +7,4 @@
 - [One-word captions](subtitulos-una-palabra.md) — one word at a time; deliver only the captioned video
 - [More realistic sets](more-realistic-sets.md) — photo textures + real relief, no ink on buildings
 - [Respaldo GitHub](respaldo-github.md) — private backup repo; run respaldar.ps1 after each short
+- [Marca ZUNARA](zunara-marca.md) — page name, mascot with magnifier and brand colours in marca/

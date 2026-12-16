@@ -157,3 +157,9 @@
 - Objetos pequeños en plano medio vertical (monedas, cuencos): escalarlos 2-3× o no se leen. Un objeto que va a las manos debe estar antes en el mundo, o hace «pop».
 - «Mirarse las palmas» con puños redondos: manos juntas delante del pecho y ojos «big» con `look` abajo. Nada sujeto a la altura de la cara: tapa la cara.
 - La miniatura con fotograma propio (THUMB fuera del rango del film) funciona y no toca el video. Los pasos del sonido se detectan de la altura de los pies. Ver recetas/14_carpintero.md.
+
+## La torre que se hundió en la porquería · 16 de diciembre de 2026
+- Sombra en el piso (nota de Andy): cada actor pisa `floorY()` real; la mancha del kit va 3 cm sobre ese suelo con polygon offset; la silueta opaca proyecta sombra; en barro, pies hundidos 7 cm. Check en `checks.ts` (R1). Reusar `sombra.ts`.
+- Objetos gigantes (torre de 40 m): nunca filmar desde debajo; se ven solo tablas. Distancia de lado para el gag y macro con fov 32-36 para que un movimiento de 40 cm se lea.
+- Una ola o un efecto con valor «apagado» por defecto debe ser −1, no 0. Barro mate (rugosidad ≥ 0,5) o se lee como agua o hielo.
+- Miniatura: personajes a 3 m de la lente con el gran objeto detrás contra el cielo. Ver recetas/15_rodas.md.
