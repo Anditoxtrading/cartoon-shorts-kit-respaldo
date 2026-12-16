@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 428344d9-d975-4f14-afb1-4fa6aeb2c8c0
-  modified: 2026-12-14T17:24:16.106Z
+  modified: 2026-12-16T02:05:15.594Z
 ---
 
 The user (writes in Spanish) makes Rick's Clips style shorts. Skill to use from 2026-12-13: see [[use-cartoon-shorts-kit]]. Old kit and stories 01-06: `C:\cartoon-kit`, one folder per story in `rick-match\stories\NN-slug\`.
@@ -25,3 +25,8 @@ Old topics were nearly all from one Paris source; see [[vary-the-world]].
 For 06 the user supplied the finished narration WAV themselves instead of having it generated with the kit's voice engine.
 
 torre_de_lluvia (story 11, "La lluvia que nadie le pagó": Charles Hatfield, San Diego 1916; topic, script and own WAV voice approved; set still approved 2026-12-15; animated, reviewed in two rounds and rendered 2026-12-15; final video, thumbnail "HIZO LLOVER / ¡Y LO DEMANDARON!" and note delivered and approved by the user 2026-12-15; recipe recetas/11_lluvia.md).
+
+muneca_edison (recipe 12) was discarded by the user. Pending in the folder and not chosen on 2026-12-15: ascensor (Otis, has voice) and alquimista_del_sultan (script only).
+
+campana_de_tinta (story 13, Song magistrate's ink-smeared bell, Mengxi Bitan book 13; chosen 2026-12-15 from 6 candidates; script v2 of 229 words approved and own WAV voice delivered 2026-12-15 (fitted to 61.07 s = 1832 f, words_es.json); production sheet PRODUCCION.md; set built with the torre_de_lluvia renderer (run.cjs/player.ts, fija.ts); three 1080 stills fija_gancho/patio/calle.jpg shown for approval (stop 3) on 2026-12-15). Other candidates offered that day, all with few shorts on YouTube: Kulibin's upstream barge, Buffalmacco's beetles with candles, Rhodes sewage vs the helepolis, Sertorius's dust, Paconius's spool.
+Set stills approved by the user ("Aprobado, anima") 2026-12-15; animated, reviewed in two rounds, 1080 master rendered; final video, thumbnail "SOLO UNA MANO / SALIÓ LIMPIA", note and recipe recetas/13_campana.md delivered 2026-12-15 (awaiting the user's verdict).

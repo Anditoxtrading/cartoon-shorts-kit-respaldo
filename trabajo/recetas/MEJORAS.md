@@ -146,3 +146,9 @@
 - Versión descartada por Andy por el guion, la animación y la cámara. No usarla como modelo. El 79,2 % de cámara fija fue un resultado rechazado. Retirar la cuota que se había impuesto. Volver a la referencia aprobada de las escaleras del faro para cámara y escenarios y a la ficha original para personajes.
 - Se permiten movimientos rápidos. Planificar para cada recorrido qué descubre el espectador, en qué palabra llega la cámara y qué acción sostiene la atención cuando frena. Verificar el ritmo en reproducción con la voz. Revisar que el guion escale hacia un remate visual y que el personaje ejecute la acción narrada en el plano.
 - Vincular las sacudidas mecánicas y los sonidos a una lista común. En esta historia coincidieron nueve de nueve. El detector puede confundir los dientes del engranaje y los gestos rápidos con parpadeos. Revisar los recortes vecinos. Ver recetas/12_muneca_edison.md.
+
+## La campana que reconocía ladrones · 15 de diciembre de 2026
+- Negro sobre negro no se lee. Una mano entintada sobre una campana entintada desaparece. Hay que mostrar el contacto con la mano clara y entintarla al retirarla.
+- Una holgura que no toca debe estar de lado al encuadre, no en profundidad. Una herramienta se escala desde la mano real que devuelve la cinemática inversa hasta el punto de contacto.
+- Las cartas tapan lo que tienen detrás. Comprobar que nadie se interpone en la línea de cámara hacia el sujeto (el juez arrodillado tapaba la campana). Una fila vista de frente se esconde tras el primero: mirarla a unos 45°.
+- Los sonidos salen de `eventos.ts`, que lee los mismos fotogramas que la animación. Ver recetas/13_campana.md.

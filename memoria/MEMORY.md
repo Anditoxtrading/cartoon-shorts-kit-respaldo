@@ -6,3 +6,4 @@
 - [Keep the kit arms](keep-kit-arms.md) — limbs always ink strokes; check shapes for accidental obscene readings
 - [One-word captions](subtitulos-una-palabra.md) — one word at a time; deliver only the captioned video
 - [More realistic sets](more-realistic-sets.md) — photo textures + real relief, no ink on buildings
+- [Respaldo GitHub](respaldo-github.md) — private backup repo; run respaldar.ps1 after each short
