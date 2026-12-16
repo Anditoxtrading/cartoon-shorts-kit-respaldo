@@ -152,3 +152,8 @@
 - Una holgura que no toca debe estar de lado al encuadre, no en profundidad. Una herramienta se escala desde la mano real que devuelve la cinemática inversa hasta el punto de contacto.
 - Las cartas tapan lo que tienen detrás. Comprobar que nadie se interpone en la línea de cámara hacia el sujeto (el juez arrodillado tapaba la campana). Una fila vista de frente se esconde tras el primero: mirarla a unos 45°.
 - Los sonidos salen de `eventos.ts`, que lee los mismos fotogramas que la animación. Ver recetas/13_campana.md.
+
+## El carpintero que dejó de ser él · 16 de diciembre de 2026
+- Objetos pequeños en plano medio vertical (monedas, cuencos): escalarlos 2-3× o no se leen. Un objeto que va a las manos debe estar antes en el mundo, o hace «pop».
+- «Mirarse las palmas» con puños redondos: manos juntas delante del pecho y ojos «big» con `look` abajo. Nada sujeto a la altura de la cara: tapa la cara.
+- La miniatura con fotograma propio (THUMB fuera del rango del film) funciona y no toca el video. Los pasos del sonido se detectan de la altura de los pies. Ver recetas/14_carpintero.md.

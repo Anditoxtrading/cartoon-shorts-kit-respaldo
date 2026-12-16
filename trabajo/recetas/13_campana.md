@@ -1,5 +1,6 @@
 # Receta 13 – La campana que reconocía ladrones
 Fecha: 15 de diciembre de 2026 · Carpeta: shorts/campana_de_tinta/ · Duración: 61,07 s (1832 f) · Render: motor propio (run.cjs), máster 1080 en una pasada
+Estado: video final aprobado por Andy el 16 de diciembre de 2026 («Aprobado»), sin cambios.
 
 ## Idea y guion
 - Idea / hook: «Hizo que siete sospechosos metieran la mano en una campana escondida tras una cortina». Fuente: Shen Kuo, «Mengxi Bitan» (1088), libro 13.
