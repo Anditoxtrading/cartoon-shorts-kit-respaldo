@@ -32,3 +32,5 @@ On 2026-12-16, after the Rodas short (story 15), the user said it lacked detail 
   - posts right in front of the lens.
   The fixes are in recetas/15_rodas.md («v3 · lo que corrigió el revisor»).
 - See [[more-realistic-sets]] and [[recetas-por-video]].
+
+**Confirmed:** the user approved Rodas v3 on 2026-12-16 ("Ahora si, apruebo"). The approach in this note is what earns approval. Apply it from v1 on, not as a rework.

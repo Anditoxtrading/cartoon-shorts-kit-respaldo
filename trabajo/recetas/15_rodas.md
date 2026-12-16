@@ -1,6 +1,6 @@
 # Receta 15 – La torre que se hundió en la porquería
 Fecha: 16 de diciembre de 2026 · Carpeta: shorts/rodas_barro/ · Duración: 62,4 s (1872 f) · Render: motor propio (run.cjs, ANGLE D3D11), máster 1080 en una pasada
-Estado: entregado en la parada 4, pendiente de la aprobación de Andy.
+Estado: v3 aprobada por Andy el 16 de diciembre de 2026 («Ahora sí, apruebo»). Entrega: deliver/La_torre_que_se_hundio_v3.mp4 + miniatura.
 
 ## Idea y guion
 - Hook: «Mandó echar toda la porquería de la ciudad por un agujero de su muralla». Fuente: Vitruvio X.16. Diogneto contra la helépolis de Demetrio (Rodas, hacia 305 a. C.).
@@ -129,3 +129,12 @@ Pasó a reglas R14-R17, con checks en `checks.ts`.
 - **Postes y vigas:** antes de fijar una cámara a la altura de los ojos, comprueba la pérgola, porque un poste a 0,3 m llenaba medio cuadro.
 - **Cámaras altas:** las alas de los sombreros tapan las caras a más de ~35° de picado. Las vistas sobre la tolva y el adarve bajaron a 25-35°.
 - **`flaw_scan`:** los vuelos generan cientos de avisos, que son movimiento previsto. Las ventanas FLIGHTS van como `planned` en `flaw_meta.json`, igual que la subida por el trofeo.
+
+## Aprobación final
+Andy aprobó la v3 («Ahora sí, apruebo») tras tres entregas: v1, v2 (sin el velo del cubo negro) y v3 (la de calidad). La nota de la v2 se resolvió con:
+- vertidos con chorro, grumos y barro que se mueve;
+- reacciones en cadena y empujones con esfuerzo;
+- cortes que cambian de sitio, de tamaño de plano o de luz;
+- cuatro vuelos largos.
+
+Lección para el próximo: desde la v1, cada corto lleva ≥ 3 tomas épicas, como en esta v3.
