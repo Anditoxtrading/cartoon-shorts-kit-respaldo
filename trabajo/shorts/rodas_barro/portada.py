@@ -4,7 +4,7 @@
 from pathlib import Path
 import subprocess as sp, shutil
 p = Path('out/rodas'); d = Path('deliver'); d.mkdir(exist_ok=True)
-raw = p / 'final' / '7000.jpg'; name = 'La_torre_que_se_hundio'
+raw = p / 'final3' / '7000.jpg'; name = 'La_torre_que_se_hundio'
 shutil.copyfile(raw, d / f'{name}_miniatura_sin_texto.jpg')
 text = (p / 'es.ass').read_text(encoding='utf-8-sig').split('Dialogue:')[0]
 for y, size, color, label in [(300, 196, 'FFFFFF', 'TORRE'), (490, 196, '3BD8FF', 'HUNDIDA')]:

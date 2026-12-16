@@ -84,3 +84,28 @@ Su posición es una función del fotograma:
 - la maqueta y la bolsa;
 - la rueda del macro, que se ve por encima del 60 %;
 - la cara del forastero cuando traga saliva.
+
+## v3 · tras la nota del autor sobre la v2 (R14-R17)
+La nota: «cuando ellos vierten los recipientes no se ve nada, la falta de movimientos de los personajes, algunos cambios de escenas no se ven bien, y también no hay tomas épicas de cámara».
+
+**Cortes:** son 13, frente a los 14 de la v2. Cada uno cae sobre una palabra y cambia de lugar, de escala o de luz:
+184, 258, 406, 559, 850, 975, 1085, 1204, 1405, 1540, 1643, 1710, 1799.
+
+**Vuelos (FLIGHTS en pistas.ts):**
+
+| Tramo | Fotogramas | Qué pasa |
+|---|---|---|
+| A+B · toma única | 0-183 | El encuadre aprobado del f0. En «porquería» la cámara baja por la cara exterior siguiendo el chorro hasta el charco y mira la muralla entera desde abajo (fov 76). Sube por la cara, pasa sobre las almenas y se queda justo sobre las almenas, angular, mirando el adarve: el arquitecto a la izquierda, los vecinos, la ciudad detrás. Los tres vecinos llegan andando: abanican el olor, se tapan la nariz, uno lo señala y otro se toca la sien en «loco». |
+| C | 184-257 | El magistrado entra andando y le arranca la bolsa en «quitado». La agita en alto, riéndose. El arquitecto tira la bolsa al aire mientras espera, después alarga la mano tras ella y se hunde. Dos mirones giran la cabeza. |
+| D | 258-405 | Macro a fov 40 que gira alrededor de la maqueta. El forastero abre los brazos y da vueltas a la manivela. La gente señala la maqueta y abre los brazos («¡oh!») cuando la grúa atrapa la torrecita. Después aplausos, la reverencia y la bolsa. El arquitecto, de brazos cruzados, se da la vuelta. |
+| E · vuelo de 40 m | 406-558 | Empieza bajo, delante de una rueda que rueda. En «torre» la cámara sube por la cara delantera, piso a piso, y pasa por encima de la plataforma; termina de lado sobre el rey, que saluda con la bahía detrás. Temblor en «elefantes». |
+| F+G · toma única | 559-849 | Empujan al forastero hasta el parapeto. Abraza su maqueta, traga saliva y juguetea con la manivela. La cámara retrocede y sube: la **gran grúa** del adarve gira su brazo hacia la torre y en «no funcionaba» se parte en dos. Los vecinos se llevan las manos a la cabeza. Vuelo sobre los tejados de la ciudad hasta el patio. Veinte vecinos de rodillas se inclinan en ola. Giro de cámara alrededor del arquitecto: niega con la cabeza, levanta un dedo en «condición» (todas las cabezas suben) y en «mía» señala la torre por encima de los tejados. |
+| H | 850-974 | Noche. Recorre la cola («todos»). La cámara sube y rodea la tolva del norte al este, a media altura (las caras se ven bajo gorros y sombreros): el **cubo** (noroeste, 904-930), el **orinal** (suroeste, 926-954) y el **barril** (norte, 946-968), que se vacía mientras la cámara se mete en el embudo. Grumos, salpicadura y el barro de la tolva sube y gira. Fundido a negro dentro del embudo (967-974). |
+| I · vuelo | 975-1084 | Sale del negro: la boca del agujero al amanecer. La cámara sale hacia atrás sobre el lago de barro y pasa junto al flanco de la torre de 40 m, que avanza con los tambores. La torre se para al borde del lago. Los soldados se encogen de hombros y se miran. |
+| J | 1085-1203 | Detrás de la rueda trasera izquierda, de frente: los dos empujadores se dan la vuelta y empujan **de espaldas**, con las manos en las rodillas, piernas batiendo el barro y la cara apretada. La cámara se aleja rápido y baja tras la pareja derecha para la caída: temblor, la corona de barro mate salta alrededor, terrones y **barro en la lente**; la torre baja sobre ellos. |
+| K · vuelo | 1204-1404 | El soldado embarrado se sacude las manos, señala al gigante y se encoge de hombros. La torre se vuelve **de cristal**: ruedas sólidas que brillan, manchas de apoyo y flechas de peso en «pocas ruedas». Después, vuelo rasante por las roderas secas en «tierra seca… aguanta». |
+| Q | 1405-1539 | Macro de tres cuartos de la rueda trasera derecha, que se hunde como cuchillo en mantequilla. Detrás, a lo largo del flanco derecho, tres soldados atrapados tiran de los pies y se sacuden el barro. |
+| L | 1540-1642 | Inserto cerrado (fov 38) del soldado que se escupe en las manos; abre plano y en «empujaban» empujan. Alarma cuando la torre se hunde. Empujan en «adelante» y tiran en «atrás»; uno resbala y se sienta en el barro. La cámara retrocede y termina en el encuadre aprobado. |
+| M · vuelo | 1643-1709 | El rey agita el puño, resopla, sube los brazos en «levantó el sitio» y señala el mar. La cámara se aleja hacia atrás y arriba: toda la flota rema mar adentro. |
+| N | 1710-1798 | El arquitecto bota y agita la bolsa; la gente vitorea con los puños arriba. La cámara sube por el trofeo hasta el cielo de mediodía. |
+| O | 1799-1871 | Corte de cielo a cielo: el de mediodía pasa a ser el de noche. La cámara baja hasta el adarve, a la cadena y al f0. |

@@ -28,3 +28,24 @@ Cada regla medible tiene su línea PASS/FAIL en `checks.ts`.
     - El velo de las vecinas era una capucha cerrada de 360°. Delante de la cara plana se veía como un cubo negro.
     - Ahora la corona es cerrada y la caída queda abierta por delante (±66°), con doble cara.
     - Check: ningún vértice de ningún sombrero queda delante de la cara (z > 0,25, y < 0,1, |x| < 0,4).
+
+## Nota del autor sobre la v2: «cuando ellos vierten los recipientes no se ve nada, la falta de movimientos de los personajes, algunos cambios de escenas no se ven bien, y también no hay tomas épicas de cámara»
+
+14. **Los vertidos se ven.** Cubo, orinal y barril sueltan cada uno un chorro marrón y brillante con grumos. El chorro cae por su parábola real hasta la tolva y salpica, y el barro de la tolva sube.
+    - Check: en cada vertido hay un chorro con flujo ≥ 0,5 durante ≥ 15 fotogramas.
+    - Check: cae dentro del aro de la tolva.
+    - Check: en pantalla mide ≥ 6 % del alto del cuadro.
+15. **Los personajes no se congelan.**
+    - Cada frase lleva un gesto grande: caminar, señalar, saltar, aplaudir, empujar o inclinarse.
+    - Los extras reaccionan en cadena.
+    - Check A: en cada segundo, alguien en pantalla (cuerpo ≥ 5 % del alto del cuadro) mueve una mano, un pie o la cadera ≥ 0,5 D.
+    - Check B: nadie en pantalla pasa 2 s sin mover una mano, un pie o la cadera ≥ 0,12 D.
+16. **Cada corte es un corte pensado:** cambia el lugar, la escala o la luz, y cae sobre una palabra.
+    - Dentro de un mismo lugar se viaja en vez de cortar: A→B y F→G son tomas únicas.
+    - Check: cada corte salta ≥ 15 m de lugar, cambia el campo ≥ 8° o cambia la luz.
+    - Check: cada corte cae a ≤ 3 f del inicio de una palabra.
+    - Check: ≤ 13 cortes.
+17. **Tomas épicas:**
+    - ≥ 3 vuelos de cámara declarados (FLIGHTS), cada uno de ≥ 40 f que recorre ≥ 25 m o sube ≥ 15 m. Ejemplos: la subida por la torre de 40 m, el vuelo sobre la ciudad, la salida del agujero sobre el lago de barro y la flota que se aleja.
+    - Dentro de un vuelo: giro ≤ 6°/f (el límite de drones del kit) y velocidad ≤ 1,4 m/f.
+    - Fuera de los vuelos sigue R8: giro ≤ 2,5°/f y velocidad ≤ 0,3 m/f.

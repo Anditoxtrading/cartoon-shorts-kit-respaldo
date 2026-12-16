@@ -64,3 +64,68 @@ Estado: entregado en la parada 4, pendiente de la aprobación de Andy.
   - Se abrió por delante; ahora se ve blanco, enmarcando la cara.
   - Regla R13 con check `faceCover()`.
   - Se volvieron a renderizar los 732 fotogramas donde salen esas vecinas.
+
+## v3 · nota de Andy sobre la v2
+La nota: «cuando ellos vierten los recipientes no se ve nada, la falta de movimientos de los personajes, algunos cambios de escenas no se ven bien, y también no hay tomas épicas de cámara».
+
+Pasó a reglas R14-R17, con checks en `checks.ts`.
+
+**Vertidos (R14).** Ver `film.ts`, «R14 the pours».
+- Cada recipiente devuelve en `fx.pours` el labio por donde sale, la velocidad, el flujo y el radio.
+- `film.ts` reconstruye cada fotograma tres tubos sobre la parábola real hasta el nivel del barro de la tolva, con grumos que bajan y gotas que salpican.
+- El nivel de la tolva sube y gira.
+- Los tres pozos quedan alrededor de la tolva, vistos desde un solo lado:
+  - cubo al oeste;
+  - orinal al este;
+  - barril al norte, que vuelca hacia la lente.
+- La cámara va alta, sobre el parapeto, para ver a la vez a los personajes y los chorros.
+- Primer intento fallido: el chorro marrón claro y brillante se leía como una barra de plástico naranja bajo la antorcha, y los grumos como pepitas de oro. Ahora es marrón muy oscuro, con grumos redondeados más pequeños.
+
+**Movimiento (R15).**
+- Check A: en cada segundo, alguien en pantalla mueve mano, pie o cadera ≥ 0,5 D. Cuenta solo quien tenga cuerpo ≥ 5 % del cuadro.
+- Check B: nadie pasa 2 s sin moverse ≥ 0,12 D.
+- La primera medida dio 31 segundos muertos y 32 ventanas congeladas. Se arreglaron con gestos sobre las palabras:
+  - el arquitecto tira la bolsa al aire;
+  - la gente señala la maqueta, abre los brazos y aplaude;
+  - el forastero abraza la maqueta y juguetea con la manivela;
+  - los vecinos se llevan las manos a la cabeza;
+  - las manos siguen al recipiente que gira;
+  - los cargadores se secan la frente;
+  - los soldados se encogen de hombros, cambian de agarre, se sacuden el barro, se escupen en las manos y uno resbala;
+  - el rey agita el puño;
+  - la gente vitorea con los puños.
+- Tirar de la cadena: amplitud 0,28 m. Todos los términos nuevos valen 0 en f0, así que el encuadre aprobado no cambia.
+
+**Cortes (R16).**
+- A+B y F+G son tomas únicas: se pasó de 14 a 13 cortes.
+- Cada corte salta ≥ 15 m, cambia el campo ≥ 8° o cambia la luz, y cae ≤ 3 f de una palabra.
+- Corte de oscuridad a oscuridad: del embudo a la boca del agujero.
+- Corte de cielo a cielo: del cielo de mediodía al de noche.
+
+**Vuelos (R17).** Ventanas FLIGHTS: giro ≤ 6°/f y velocidad ≤ 1,4 m/f; fuera de ellas, 2,5°/f y 0,3 m/f.
+- Una cara plana a menos de 30 m (la torre de 18 m de base) llena el cuadro de tablas: la subida de 40 m se hace en 3/4, desde la esquina.
+- El lado −x de la torre queda en sombra al amanecer: los vuelos I, J y K van por el lado iluminado (+x).
+- La macro de la maqueta va por su lado abierto (+z). Por detrás, la muralla de la maqueta llena el cuadro como un bloque borroso.
+- Nuevo check: la lente nunca entra en las torres de la muralla. Esas torres salen 5,5 m hacia fuera; un vuelo rasante pasaba por dentro.
+
+**Barro en la lente.**
+- El tamaño se pone en unidades del cuadro (fracción del medio alto visible a 0,2 m), oscuro y con `toneMapped: false`.
+- El primer intento tapaba todo el cuadro de ocre.
+
+**Mundo:** la gran grúa del forastero en el adarve. Su brazo gira hacia la torre y se parte en dos en «no funcionaba».
+
+**Torre de cristal:**
+- La torre lleva copias propias de los materiales: la caché de `real()` se comparte con la muralla y la ciudad. Al copiarlas hay que conservar `onBeforeCompile` y `customProgramCacheKey`.
+- Ruedas sólidas que brillan, manchas de apoyo y flechas de peso en «pocas ruedas».
+
+### v3 · lo que corrigió el revisor independiente (dos rondas)
+- **Ola de barro:** un toro brillante se leía como un tubo naranja de plástico. Ahora es una corona de láminas mate (icosaedros aplastados, `flatShading`, color #3b2915) que suben y caen en ~26 f, más 70 terrones. Las piezas que caen entre la lente y los soldados se ocultan (±0,15 rad hacia la cámara), para que se vean las caras.
+- **La caída se lee:** la torre da un bandazo lateral de ~4° (`rz`) que vuelve a su sitio antes de 1200; así el fotograma aprobado de 1643 no cambia. La cámara queda baja y detrás de la misma pareja que empujaba (sin latigazo a la otra rueda).
+- **Picado al embudo:** un chorro pegado a la lente se lee como una forma obscena. El barril se vacía antes (962-968) y la toma acaba en un fundido a negro (tarjeta negra delante de la cámara, `fx.black`); I sale del negro.
+- **Empujar de cara a la lente:** con cartas que siempre miran a cámara, empujar con las manos por detrás no se ve. Empujan de espaldas contra la rueda, con las manos en las rodillas.
+- **Alcance de los brazos:** el brazo del kit mide unos 0,6 m. Un recipiente a más distancia flota sin manos, así que acerqué al que lo carga y bajé el recipiente al borde de la tolva.
+- **Señalar algo lejano:** con la cámara detrás del personaje, la torre queda detrás de su cabeza y el brazo se esconde. La cámara se aparta 1,2 m de la línea personaje–torre, la torre queda a un lado y el brazo se extiende hacia ella.
+- **Suelo del patio:** la losa mide 5 cm y tapaba la mancha de contacto. `floorY` devuelve ahora `COURT_Y`, y los actores y el taburete se apoyan en la losa.
+- **Postes y vigas:** antes de fijar una cámara a la altura de los ojos, comprueba la pérgola, porque un poste a 0,3 m llenaba medio cuadro.
+- **Cámaras altas:** las alas de los sombreros tapan las caras a más de ~35° de picado. Las vistas sobre la tolva y el adarve bajaron a 25-35°.
+- **`flaw_scan`:** los vuelos generan cientos de avisos, que son movimiento previsto. Las ventanas FLIGHTS van como `planned` en `flaw_meta.json`, igual que la subida por el trofeo.

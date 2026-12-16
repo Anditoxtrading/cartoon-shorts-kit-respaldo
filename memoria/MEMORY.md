@@ -8,3 +8,4 @@
 - [More realistic sets](more-realistic-sets.md) — photo textures + real relief, no ink on buildings
 - [Respaldo GitHub](respaldo-github.md) — private backup repo; run respaldar.ps1 after each short
 - [Marca ZUNARA](zunara-marca.md) — page name, mascot with magnifier and brand colours in marca/
+- [Calidad de animación](calidad-animacion.md) — vertidos visibles, personajes vivos, cortes cuidados, ≥3 tomas épicas por corto

@@ -18,3 +18,9 @@ export function stance(o: Stance): Pose3 {
   return { hips: c, turn: g, lean: o.lean, bend: o.bend, head: o.head, footR: w > 0 ? support : free, footL: w > 0 ? free : support, kneePoleR: w > 0 ? kneeA : kneeB, kneePoleL: w > 0 ? kneeB : kneeA,
     handR: o.handRAt ?? local(c, g, ...o.handR), handL: o.handLAt ?? local(c, g, ...o.handL), elbowPoleR: o.elbowR, elbowPoleL: o.elbowL, face: o.face };
 }
+/** kneeling, sitting back on the heels: knees forward and apart, shins back, hips low (0.5 D); `bob` lifts and lowers the body for a bow */
+export function kneel(o: { turn: number; lean?: [number, number]; head?: Pose3["head"]; handR: V3; handL: V3; handRAt?: V3; handLAt?: V3; elbowR?: V3; elbowL?: V3; bob?: number; face: Face }): Pose3 {
+  const g = o.turn, c = local([0, 0.5 + (o.bob ?? 0), 0], g, 0, 0, 0), floor: V3 = [0, 0.034, 0];
+  return { hips: c, turn: g, lean: o.lean, head: o.head, footR: { p: local(floor, g, 0.3, 0, -0.5), heading: g, toe: 0.7 }, footL: { p: local(floor, g, -0.3, 0, -0.5), heading: g, toe: 0.7 },
+    kneePoleR: dl(g, 0.45, -0.4, 2), kneePoleL: dl(g, -0.45, -0.4, 2), handR: o.handRAt ?? local(c, g, ...o.handR), handL: o.handLAt ?? local(c, g, ...o.handL), elbowPoleR: o.elbowR, elbowPoleL: o.elbowL, face: o.face };
+}

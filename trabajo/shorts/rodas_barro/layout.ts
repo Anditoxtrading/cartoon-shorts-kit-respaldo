@@ -52,7 +52,7 @@ export const THUMB = 7000;
 export const HOOK = { arch: [HAUL.x, HAUL.z] as [number, number] };
 
 // ---------- floors (RULES R1: a character stands ON the real surface, its shadow lies on it) ----------
-export const MUD_Y = 0.045, PAVE_Y = 0.06, STYLO_Y = 0.32, WALK_Y = WALL.WALK + 0.03, STEP_Y = WALL.WALK + HAUL.step, SHIP_DECK = 1.675;
+export const COURT_Y = 0.05, MUD_Y = 0.045, PAVE_Y = 0.06, STYLO_Y = 0.32, WALK_Y = WALL.WALK + 0.03, STEP_Y = WALL.WALK + HAUL.step, SHIP_DECK = 1.675;
 /** the height of the floor a foot meets at (x, z); mudK = how far the puddle has grown (1 = the full puddle of the morning) */
 export function floorY(x: number, z: number, mudK = 1): number {
   if (x > WALL.x0 && x < WALL.x1 && z < -0.7 && z > -WALL.T) {
@@ -62,6 +62,7 @@ export function floorY(x: number, z: number, mudK = 1): number {
   const stoaFront = STOA.z + STOA.depth / 2 + 1.1;
   if (x > STOA.x0 - 1.3 && x < STOA.x1 + 1.3 && z < stoaFront && z > STOA.z - STOA.depth / 2 - 1.1) return STYLO_Y;
   if (x > AGORA.x0 && x < AGORA.x1 && z > AGORA.z0 && z < AGORA.z1) return PAVE_Y;
+  if (x > COURT.x0 && x < COURT.x1 && z > COURT.z0 && z < COURT.z1) return COURT_Y; // the slab of the court (5 cm)
   if (mudK > 0 && ((x - MUD.x) / (MUD.rx * mudK)) ** 2 + ((z - MUD.z) / (MUD.rz * mudK)) ** 2 < 0.85) return MUD_Y;
   return 0;
 }

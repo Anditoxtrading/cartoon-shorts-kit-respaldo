@@ -164,3 +164,29 @@
 - Una ola o un efecto con valor «apagado» por defecto debe ser −1, no 0. Barro mate (rugosidad ≥ 0,5) o se lee como agua o hielo.
 - Miniatura: personajes a 3 m de la lente con el gran objeto detrás contra el cielo. Ver recetas/15_rodas.md.
 - Sombreros de las cartas (nota de Andy, Rodas): nada que envuelva la cabeza 360° (capucha, velo, turbante caído). Delante de la cara plana se lee como un cubo negro. Dejar la parte de abajo abierta por delante con LatheGeometry(phiStart, phiLength). Check `faceCover()` en sombreros.ts (R13).
+
+## Calidad de animación (nota de Andy sobre Rodas v2) · 16 de diciembre de 2026
+Medir antes de mirar: R14-R17 en `shorts/rodas_barro/checks.ts`, reutilizables.
+
+**Vertidos.**
+- Todo líquido que cae se construye: tubo sobre la parábola real, con grumos y salpicadura.
+- Se comprueba en pantalla: ≥ 15 f y ≥ 6 % del alto del cuadro.
+- Marrón muy oscuro: bajo antorchas, el marrón claro brillante parece plástico u oro.
+
+**Personajes vivos.**
+- Check de movimiento por segundo y de nadie congelado 2 s.
+- Cada frase lleva un gesto grande.
+- Las manos siguen al objeto que gira.
+- Los extras reaccionan en cadena y los que esperan hacen algo (secarse la frente, sacudirse el barro).
+
+**Cortes.**
+- Dentro de un lugar se viaja (tomas únicas).
+- Cada corte cambia lugar, escala o luz sobre una palabra.
+- Cortes por coincidencia: de oscuro a oscuro, de cielo a cielo.
+
+**Tomas épicas.**
+- ≥ 3 vuelos declarados, con límites del kit: 6°/f y 1,4 m/f.
+- Los objetos gigantes se recorren en 3/4, nunca pegados a una cara plana.
+- Ir por el lado al sol.
+- Check de que la lente no entra en edificios, incluidas las torres que sobresalen del muro.
+- (Rodas v3, revisor) Antes de dar por buena una toma, comprobar: brazos al alcance (~0,6 m) de lo que sujetan; nada pegado a la lente (postes, chorros); el gesto clave (señalar, empujar) se ve con cartas de cara a cámara; picados ≤ 35° si hay sombreros de ala; el clímax con un movimiento grande que vuelva a su estado (bandazo, sacudida) para no tocar fotogramas aprobados.

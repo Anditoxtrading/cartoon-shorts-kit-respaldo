@@ -69,3 +69,13 @@ export const PRIESTS: Who[] = [0, 1].map((j) => ({ id: "priest" + j,
     clothes: [{ t: "plain", color: "#f6f2ea" }, { t: "band", s0: 0.3, s1: 0.36, color: "#d8b25a" }] },
   hat: { kind: "laurel", color: "#5e8a36", band: "#86a84a" },
   face: { eyes: "moon", lid: 0.3, mouth: "o", brows: { ang: 0.2, height: 0.06 }, eyesY: 0.0 } }));
+/** the crowd of Rhodes (rows 7 and 13: «la ciudad entera»): fourteen more citizens, each its own colours, hair, hat and face */
+const CC = ["#3a7a9a", "#c8604a", "#d8a03a", "#5a6ab8", "#6a8a3a", "#e07a4a", "#ece2cc", "#8a3a6a", "#2c6a8e", "#b89a4a", "#4a8a6a", "#c8c0b0", "#9a5a3a", "#3a5aa8"];
+const CH = ["#2a1a10", "#5a3a20", "#1e1612", "#8a5a2a", "#cfc8bc", "#3a2418", "#6a3a1e", "#2a1a10", "#4a2a18", "#d8d0c4", "#1e1612", "#7a4a28", "#2a1a10", "#5a4a3a"];
+const CHAT: (Who["hat"] | undefined)[] = [undefined, { kind: "veil", color: "#f2ead8", band: "#c8604a" }, { kind: "petasos", color: "#d8bc78", band: "#5a6ab8" }, undefined, { kind: "laurel", color: "#5e8a36", band: "#86a84a" },
+  undefined, { kind: "veil", color: "#e8d2a6", band: "#3a7a9a" }, undefined, { kind: "petasos", color: "#c8a868", band: "#8a3a2a" }, { kind: "laurel", color: "#5e8a36", band: "#86a84a" }, undefined, { kind: "veil", color: "#f2ead8", band: "#9a5a3a" }, undefined, undefined];
+const CF: Face[] = [{ eyes: "O", mouth: "o", eyesY: 0.02 }, { eyes: "arc", mouth: "smile", eyesY: 0.02 }, { eyes: "moon", lid: 0.3, mouth: "line", eyesY: 0.0 }];
+export const CROWD: Who[] = CC.map((color, j) => ({ id: "c" + j,
+  style: { ...base, width: 0.94 + ((j * 37) % 25) / 100, size: 0.9 + ((j * 53) % 17) / 100, hair: hair(CH[j], 0.5 + ((j * 29) % 30) / 100, j % 3), mark: j % 5 === 2 ? { t: "mustache" } as const : undefined,
+    clothes: [{ t: "plain", color }, { t: "band", s0: 0.04, s1: 0.1, color: CC[(j + 5) % CC.length] }] },
+  hat: CHAT[j], face: CF[j % 3] }));

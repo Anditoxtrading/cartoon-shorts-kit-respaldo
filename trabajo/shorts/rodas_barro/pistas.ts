@@ -17,12 +17,19 @@ export function path(f: number, keys: number[][]) {
     return lerp(u, c[j], t * t * (3 - 2 * t)) + w * t * (1 - t) * ((1 - t) * l - t * r); });
 }
 
-/** the shots: [first frame, name] — every change is a cut (PRODUCCION.md) */
+/** the segments: [first frame, name] (PRODUCCION.md v2). Not every joint is a cut: A→B and F→G are one flight each */
 export const SHOTS: [number, string][] = [
   [0, "A gancho"], [105, "B vecinos"], [184, "C sueldo"], [258, "D maqueta"], [406, "E torre"], [559, "F forastero"], [697, "G patio"],
-  [850, "H cubos"], [975, "I tambores"], [1085, "J empujan"], [1204, "K ruedas"], [1540, "L hundida"], [1643, "M rey"], [1710, "N trofeo"], [1799, "O cadena"]];
+  [850, "H cubos"], [975, "I tambores"], [1085, "J empujan"], [1204, "K ruedas"], [1405, "Q mantequilla"], [1540, "L hundida"], [1643, "M rey"], [1710, "N trofeo"], [1799, "O cadena"]];
+/** the real cuts (R16: each one designed — a change of place, scale or light, on the word) */
+export const CUTS = [184, 258, 406, 559, 850, 975, 1085, 1204, 1405, 1540, 1643, 1710, 1799];
+/** the declared flights (R17): the camera may travel fast there (≤ 1.4 m/f, turn ≤ 4.5°/f) */
+export const FLIGHTS: [number, number][] = [[24, 132], [406, 559], [636, 800], [800, 850], [850, 975], [975, 1085], [1250, 1404], [1668, 1710], [1799, 1846]];
 export const shotAt = (f: number) => { let k = 0; for (let i = 0; i < SHOTS.length; i++) if (f >= SHOTS[i][0]) k = i; return SHOTS[k][1].split(" ")[0]; };
 export const filmF = (f: number) => (f >= N ? f - N : f < 0 ? f + N : f);
+
+/** the king's fleet rows away at the end of row 12 (metres backed off, along the ships' own axes) */
+export const shipBack = (fIn: number) => { const f = filmF(fIn); return f >= 1680 && f < 1710 ? 6 * on(f, 1680, 1710) : 0; };
 
 export type Mode = "night" | "noon" | "eve" | "dawn";
 /** the light of each stretch */
@@ -60,7 +67,8 @@ export function towerAt(fIn: number): TowerState {
   const rock = f >= 1596 && f < 1645 ? -0.01 * Math.sin(Math.PI * sat((f - 1596) / 20)) + 0.01 * Math.sin(Math.PI * sat((f - 1618) / 22)) : 0;
   const y = -(drop + slow + deep) - (f < 1049 ? 0 : 0.04 * on(f, 1049, 1060));
   const k = sat(-y / 1.55);
-  return { x, y, z: zIn, rx: -0.06 * k + rock + (f >= 1049 && f < 1166 ? -0.004 : 0), rz: -0.035 * k, ry: 0.04, roll: (60 - zIn) / WR + (f > 1095 && f < 1166 ? 0.02 * Math.sin(f * 0.9) : 0),
+  const lurch = f >= 1166 && f < 1200 ? Math.sin(Math.PI * sat((f - 1166) / 34)) * (1 - 0.35 * sat((f - 1180) / 20)) : 0;
+  return { x, y, z: zIn, rx: -0.06 * k + rock + (f >= 1049 && f < 1166 ? -0.004 : 0), rz: -0.035 * k - 0.075 * lurch, ry: 0.04, roll: (60 - zIn) / WR + (f > 1095 && f < 1166 ? 0.02 * Math.sin(f * 0.9) : 0),
     muddy: on(f, 1170, 1200), rims: sat(-y / 0.4) };
 }
 
