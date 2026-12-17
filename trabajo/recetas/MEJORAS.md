@@ -190,3 +190,8 @@ Medir antes de mirar: R14-R17 en `shorts/rodas_barro/checks.ts`, reutilizables.
 - Ir por el lado al sol.
 - Check de que la lente no entra en edificios, incluidas las torres que sobresalen del muro.
 - (Rodas v3, revisor) Antes de dar por buena una toma, comprobar: brazos al alcance (~0,6 m) de lo que sujetan; nada pegado a la lente (postes, chorros); el gesto clave (señalar, empujar) se ve con cartas de cara a cámara; picados ≤ 35° si hay sombreros de ala; el clímax con un movimiento grande que vuelva a su estado (bandazo, sacudida) para no tocar fotogramas aprobados.
+- (Carta canta, revisor) **Objetos que cuentan la historia:**
+  - Pintar su cara visible con lo que los hace reconocibles: el melón partido lleva corteza verde, pulpa salmón y pepitas; una caja de arena no es un montículo.
+  - Si hay que contar algo (5 y 4, 8, 10 círculos), los objetos van separados, sin taparse y fuera de la franja de subtítulos. Cada unidad se marca con un gesto o un salto.
+- (Carta canta, revisor) **El bucle se mira con la tira de los últimos 12 + primeros 6 fotogramas antes del render final:** cualquier prop que cambie (la venda) rompe el cierre.
+- (Carta canta) **Hoja de prueba a 540 (1 de cada 24 f, ~30 s) antes de cada máster:** se encontraron cuatro rondas de encuadres malos (cabezas cortadas, actores pegados a la lente) que los checks no ven.
