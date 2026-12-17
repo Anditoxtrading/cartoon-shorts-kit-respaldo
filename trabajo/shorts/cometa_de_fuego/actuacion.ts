@@ -124,6 +124,22 @@ const grip = (a: Actor, side: 1 | -1, t: P3) => { const l = toL(a.at, a.S, reach
 const pole = (key: string, kind: PoleKind, hand: P3, dir: P3, below: number, above: number): Pole => { const d = scl(dir, 1 / len(dir));
   return { key, kind, a: sub(hand, scl(d, below)), b: add(hand, scl(d, above)) }; };
 
+// ---------- crowds (R14: an army is an army) ----------
+/** the queen's field army: red coats and bronze helmets, so it never mixes with the brown rebels */
+const TROPA: Who[] = GUARDIAS.map((g, i) => ({ ...g, id: `t${i}`, style: { ...g.style, clothes: [{ t: "plain", color: ["#b8302a", "#a82a28", "#c43a2c"][i] }, ...(g.style.clothes ?? []).slice(1)] }, hat: { kind: "casco", color: "#c8963a", band: "#7a2418" } }) as Who);
+/** n spots on a loose grid in front of a fixed lens basis: rows across the view, widening with depth, jittered; spots inside an `avoid` circle are skipped */
+const grid = (base: number[], n: number, perRow: number, d0: number, gap: number, spacing: number, seed: string, avoid: [number, number, number][] = []): [number, number][] => {
+  const out: [number, number][] = []; let k = 0;
+  while (out.length < n && k < n * 4) { const row = Math.floor(k / perRow), col = k % perRow; k++;
+    const j1 = (hash(`${seed}a${k}`) % 100) / 100 - 0.5, j2 = (hash(`${seed}b${k}`) % 100) / 100 - 0.5, depth = d0 + row * gap + j2 * gap * 0.6;
+    const side = ((col - (perRow - 1) / 2 + (row % 2) * 0.5) * spacing + j1 * spacing * 0.6) * (depth / d0);
+    const [x, z] = relC(base, side, depth); if (avoid.some(([ax, az, r]) => Math.hypot(x - ax, z - az) < r)) continue; out.push([x, z]); }
+  return out; };
+/** n spots in ranks on world axes: `across` along z, ranks back along -x from (x0, zc) */
+const ranks = (n: number, across: number, x0: number, zc: number, dz: number, dx: number, seed: string): [number, number][] =>
+  Array.from({ length: n }, (_, i) => { const r = Math.floor(i / across), c = i % across, j = (hash(`${seed}${i}`) % 100) / 100 - 0.5;
+    return [x0 - r * dx + j * 0.3, zc + (c - (across - 1) / 2 + (r % 2) * 0.35) * dz + j * 0.25] as [number, number]; });
+
 // ---------- the kite, the reel, the star ----------
 const G = GENERAL_SPOT;
 /** the general's body basis on the kite nights: facing the hook lens (fixed, so nothing slides when the camera moves) */
@@ -230,6 +246,15 @@ export function cast(fIn: number): Cast {
       const a = stand(`r5${i}`, REBELDES[i % 4], x, z, f, cam, { face: roar > 0.5 ? { ...SHOUT, mouthOpen: 0.6 + 0.4 * pump } : { ...LAUGH, mouthOpen: 0.35 + 0.2 * Math.sin(f * 0.3 + i) },
         hR: lerp3([0.75, 0.85, 0.3], [0.8, 1.55 + 0.15 * pump, 0.3], roar), hL: [-0.72, 0.3 + 0.2 * roar, 0.25] });
       actors.push(a); st.poles.push(pole(`r5p${i}`, torch ? "torch" : "spear", handW(a, "R"), [0.05, 1, 0.02], torch ? 0.35 : 1.1, torch ? 0.45 : 1.5)); });
+    // the rest of the rebel army: rows down the slope behind the rock and out to the sides
+    grid(v0, 22, 8, 7.6, 1.5, 0.72, "near", [[CH.x, CH.z, 2.1], ...R5.map(([sd, dp]) => [...relC(v0, sd, dp), 0.7] as [number, number, number])]).forEach(([x, z], i) => { const ph = i * 2.3, pump = roar * (0.5 + 0.5 * Math.sin(f * 0.5 + ph)), torch = i % 2 === 0;
+      const a = stand(`cn${i}`, REBELDES[(i + 2) % 4], x, z, f, cam, { face: roar > 0.5 ? { ...SHOUT, mouthOpen: 0.5 + 0.4 * pump } : { ...LAUGH, mouthOpen: 0.3 + 0.2 * Math.sin(f * 0.31 + ph) },
+        hR: lerp3([0.75, 0.85 + 0.06 * Math.sin(f * 0.23 + ph), 0.3], [0.8, 1.5 + 0.18 * pump, 0.3], roar), hL: [-0.72, 0.32 + 0.25 * roar, 0.25], lean: [0.03 * Math.sin(f * 0.15 + ph), 0.02] });
+      actors.push(a); st.poles.push(pole(`cnp${i}`, torch ? "torch" : "spear", handW(a, "R"), [0.05, 1, 0.02], torch ? 0.35 : 1.1, torch ? 0.45 : 1.5)); });
+    grid(v0, 56, 9, 13.8, 2.2, 1.2, "camp", [[CH.x, CH.z, 2.6], [832, 2.5, 3.4]]).forEach(([x, z], i) => { const ph = i * 1.7 + (hash(`c${i}`) % 7), pump = roar * (0.5 + 0.5 * Math.sin(f * 0.5 + ph)), torch = i % 3 === 0, flag = i % 9 === 4;
+      const a = stand(`cr${i}`, REBELDES[(i * 3 + 1) % 4], x, z, f, cam, { face: roar > 0.5 ? { ...SHOUT, mouthOpen: 0.5 + 0.4 * pump } : { ...LAUGH, mouthOpen: 0.3 + 0.2 * Math.sin(f * 0.27 + ph) },
+        hR: lerp3([0.75, 0.8 + 0.06 * Math.sin(f * 0.21 + ph), 0.3], [0.8, 1.5 + 0.18 * pump, 0.3], roar), hL: lerp3([-0.72, 0.32, 0.25], [-0.8, 1.2 + 0.2 * pump, 0.3], roar * (i % 2)), lean: [0.03 * Math.sin(f * 0.13 + ph), 0.02] });
+      actors.push(a); st.poles.push(pole(`crp${i}`, flag ? "rebel" : torch ? "torch" : "spear", handW(a, "R"), [0.05, 1, 0.02], flag ? 0.8 : torch ? 0.35 : 1.1, flag ? 2.0 : torch ? 0.45 : 1.5)); });
     st.tent = on(f, 671, 684); st.snowfall = f >= 666 ? f - 666 : -1;
     return { actors, st };
   }
@@ -360,9 +385,9 @@ export function cast(fIn: number): Cast {
     st.doors = on(f, 1524, 1556); st.crater = false;
     const genP = walker("general", GENERAL, plan(1536, [46, 0.2], [55, 0.4]), f, cam, { speed: 3.2, face: FIERCE, hR: [0.8, 1.7, 0.3], lean: [0, 0.12] });
     actors.push(genP); st.poles.push(pole("sword", "sword", handW(genP, "R"), [0.2, 1, 0.1], 0.12, 0.85));
-    for (let i = 0; i < 10; i++) { const z = [-1.8, 1.6, -0.4, 2.2, -2.3, 0.9, -1.2, 1.9, 0.2, -2.0][i], row = Math.floor(i / 3), x0 = 44.5 - row * 1.6 - (i % 3) * 0.4, flag = i === 1 || i === 4 || i === 8;
-      const w = walker(`s${i}`, GUARDIAS[i % 3], plan(1540 + i * 2, [x0, z], [x0 + 8.5, z * 1.15]), f, cam, { speed: 3.2, face: { ...SHOUT, mouthOpen: 0.7 }, hR: [0.72, 1.1, 0.35], lean: [0, 0.12] });
-      actors.push(w); st.poles.push(pole(`s${i}p`, flag ? "flag" : "spear", handW(w, "R"), flag ? [0.05, 1, 0] : [0.4, 1, 0.1], flag ? 1.0 : 1.1, flag ? 2.2 : 1.5)); }
+    ranks(40, 4, 44.2, 0, 1.25, 1.25, "gate").forEach(([x0, z], i) => { const row = Math.floor(i / 4), flag = i % 7 === 1;
+      const w = walker(`s${i}`, TROPA[i % 3], plan(1538 + row * 3 + (i % 2), [x0, z], [x0 + 8.5, z * 1.2]), f, cam, { speed: 3.2, face: { ...SHOUT, mouthOpen: 0.7 }, hR: [0.72, 1.1, 0.35], lean: [0, 0.12] });
+      actors.push(w); st.poles.push(pole(`s${i}p`, flag ? "flag" : "spear", handW(w, "R"), flag ? [0.05, 1, 0] : [0.4, 1, 0.1], flag ? 1.0 : 1.1, flag ? 2.2 : 1.5)); });
     return { actors, st };
   }
 
@@ -376,7 +401,7 @@ export function cast(fIn: number): Cast {
       actors.push(w);
       if (f < 1613) st.poles.push(pole(`rb${i}`, "rebel", handW(w, "R"), [0.1, 1, 0], 0.8, 2.0));
       else { const at = walker(`r${i}`, REBELDES[i], pl, 1613, cam, { speed: 2 }).at, gx = at[0] - 0.3, gz = at[2] + 0.3;
-        st.poles.push({ key: `rbf${i}`, kind: "rebel", a: [gx, groundY(gx, gz) + 0.06, gz], b: [gx - 1.9, groundY(gx - 1.9, gz + 1.2) + 0.06, gz + 1.2] }); } }
+        st.poles.push({ key: `rbf${i}`, kind: "rebel", a: [gx, groundY(gx, gz) + 0.06, gz], b: [gx + 1.2, groundY(gx, gz) + 1.0, gz + 1.3] }); } }
     // the chief: runs, is caught in his own banner (wrapped round his body, his face clear), turns dizzy
     const cp = plan(1598, [825.5, 5.0], [829.5, 6.0]), runs = f < doneAt(cp, 2);
     const chief = runs ? walker("jefe", JEFE, cp, f, cam, { speed: 2, face: SCARED, lean: [0, 0.1] })
@@ -385,10 +410,22 @@ export function cast(fIn: number): Cast {
     if (runs) st.poles.push(pole("jb", "rebel", handW(chief, "R"), [0.1, 1, 0], 0.8, 2.0));
     else st.wrap = { at: hipsW(chief), S: chief.S, k: on(f, doneAt(cp, 2), doneAt(cp, 2) + 10) };
     // the queen's soldiers come up and close round them; the general behind them
-    for (let i = 0; i < 4; i++) { const z = [3.0, 6.5, 10.5, 14.0][i], x0 = 817 + i * 0.5, x1 = 822.5 + (i % 2);
-      const w = walker(`s${i}`, GUARDIAS[i % 3], plan(1600 + i * 3, [x0, z], [x1, z]), f, cam, { speed: 1.6, face: FIERCE, hR: [0.72, 0.9, 0.35] });
-      actors.push(w); st.poles.push(pole(`sq${i}`, "spear", handW(w, "R"), [0.6, 0.7, 0], 1.0, 1.6)); }
+    for (let i = 0; i < 4; i++) { const z = [5.2, 7.6, 10.5, 14.0][i], x0 = 817 + i * 0.5, x1 = 822.5 + (i % 2);
+      const w = walker(`s${i}`, TROPA[i % 3], plan(1600 + i * 3, [x0, z], [x1, z]), f, cam, { speed: 1.6, face: FIERCE, hR: [0.72, 0.9, 0.35] });
+      actors.push(w); st.poles.push(pole(`sq${i}`, "spear", handW(w, "R"), [0.15, 1, 0.05], 1.0, 1.6)); }
     actors.push(walker("general", GENERAL, plan(1606, [818, 8.0], [823.5, 8.3]), f, cam, { speed: 1.6, face: f > 1650 ? CALM : FIERCE }));
+    const runStand = (key: string, who: Who, to: [number, number], pl: StepPlan, speed: number, f: number, o: SO, oStop: SO) => f < doneAt(pl, speed) ? walker(key, who, pl, f, cam, { speed, ...o }) : stand(key, who, to[0], to[1], f, cam, { ...oStop, turn: settle(f, pl, speed, cam, to[0], to[1]) });
+    // the rest of the army in two ranks from the west, and a line coming down from the fort on the east: nobody gets away
+    ranks(22, 11, 817.2, 11.6, 1.45, 1.4, "west").forEach(([x0, z], i) => { const to: [number, number] = [x0 + 5.2, z], pl = plan(1600 + Math.floor(i / 11) * 4 + (i % 3), [x0, z], to);
+      const w = runStand(`qw${i}`, TROPA[i % 3], to, pl, 1.6, f, { face: FIERCE, hR: [0.72, 0.9, 0.35] }, { face: FIERCE, hR: [0.72, 0.9 + 0.05 * Math.sin(f * 0.2 + i), 0.35] });
+      actors.push(w); const fl = i % 3 === 1; st.poles.push(pole(`qwp${i}`, fl ? "flag" : "spear", handW(w, "R"), fl ? [0.05, 1, 0] : [0.15, 1, 0.05], 1.0, fl ? 2.2 : 1.6)); });
+    ranks(14, 7, 838.6, 13.4, 1.25, 1.2, "east").forEach(([x0, z], i) => { const to: [number, number] = [x0 - 3.0, z], pl = plan(1612 + (i % 3) * 2, [x0, z], to);
+      const w = runStand(`qe${i}`, TROPA[(i + 1) % 3], to, pl, 1.6, f, { face: FIERCE, hR: [0.72, 0.9, 0.35] }, { face: FIERCE, hR: [0.72, 0.9 + 0.05 * Math.sin(f * 0.2 + i), 0.35] });
+      actors.push(w); const fl = i % 3 === 0; st.poles.push(pole(`qep${i}`, fl ? "flag" : "spear", handW(w, "R"), fl ? [0.05, 1, 0] : [-0.15, 1, 0.05], 1.0, fl ? 2.2 : 1.6)); });
+    ranks(24, 8, 830.6, 11.0, 1.2, 1.4, "flee").forEach(([x0, z], i) => { const to: [number, number] = [x0 + 2.6, z + 0.4], pl = plan(1601 + (i % 5) * 2, [x0, z], to), hold = on(f, 1650 + (i % 4) * 2, 1660 + (i % 4) * 2);
+      const w = runStand(`qr${i}`, REBELDES[i % 4], to, pl, 2.2, f, { face: SCARED, hR: [0.75, 1.75, 0.25], lean: [0, 0.1] },
+        { face: SCARED, hR: lerp3([0.72, 0.4, 0.3], [0.75, 1.75, 0.2], hold), hL: lerp3([-0.72, 0.4 + 0.1 * Math.sin(f * 0.4 + i), 0.3], [-0.75, 1.75, 0.2], hold) });
+      actors.push(w); });
     return { actors, st };
   }
 
@@ -397,6 +434,10 @@ export function cast(fIn: number): Cast {
   const c = view(1700), cower = on(f, 1716, 1726);
   ([[REBELDES[0], 0.55, 4.6], [REBELDES[2], 1.35, 5.6], [REBELDES[3], -0.3, 6.6]] as [Who, number, number][]).forEach(([who, side, d], i) => { const [x, z] = relC(c, side, d);
     const a = stand(`rr${i}`, who, x, z, f, cam, { face: cower > 0.5 ? SCARED : AWE, drop: 0.22 * cower, lean: [0, -0.05 * cower], hR: lerp3([0.72, 0.4, 0.3], [0.8, 1.45, 0.4], cower), hL: lerp3([-0.72, 0.4, 0.3], [-0.8, 1.45, 0.4], cower) });
-    actors.push(a); if (i === 0) st.poles.push(pole("rt", "torch", handW(a, "R"), [0.05, 1, 0], 0.35, 0.45)); });
+    actors.push(a); });
+  grid(c, 64, 8, 8.5, 2.6, 1.25, "night", [[832, 2.5, 3.4]]).forEach(([x, z], i) => { const k = on(f, 1712 + (i % 6) * 2, 1722 + (i % 6) * 2);
+    const a = stand(`rn${i}`, REBELDES[(i + 2) % 4], x, z, f, cam, { face: k > 0.5 ? SCARED : AWE, drop: 0.2 * k, lean: [0.03 * Math.sin(f * 0.11 + i), -0.04 * k],
+      hR: lerp3([0.72, 0.45 + 0.05 * Math.sin(f * 0.19 + i), 0.3], [0.8, 1.45, 0.4], k), hL: lerp3([-0.72, 0.4, 0.3], [-0.8, 1.45, 0.4], k) });
+    actors.push(a); if (i % 4 === 1) st.poles.push(pole(`rnt${i}`, "torch", handW(a, "R"), [0.05, 1, 0], 0.35, 0.45)); });
   return { actors, st };
 }

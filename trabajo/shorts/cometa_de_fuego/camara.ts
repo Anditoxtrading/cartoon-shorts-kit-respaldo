@@ -31,7 +31,7 @@ const RT = ROCK_TOP();
 export const C9101 = { pos: [CHIEF_ROCK.x - 5.6, gy(CHIEF_ROCK.x, CHIEF_ROCK.z) + 1.6, CHIEF_ROCK.z + 6.2] as V, at: [CHIEF_ROCK.x + 1.2, gy(CHIEF_ROCK.x, CHIEF_ROCK.z) + 1.9, CHIEF_ROCK.z - 1.5] as V, focus: [CHIEF_ROCK.x, CHIEF_ROCK.z + 0.5] };
 export const C9102 = { pos: [-130.5, gy(-130.5, -54.95) + 2.6, -54.95] as V, at: [-141.4, gy(-138, -63) + 1.9, -66.6] as V, focus: [-138, -63] };
 /** the rebel camp at midnight (rows E, F, R): the lens east of the chief, the glow of the fallen star behind him */
-export const CE: V = [845.8, gy(845.8, 9.6) + 0.45, 9.6];
+export const CE: V = [845.8, gy(845.8, 9.6) + 1.25, 9.6];
 
 // the loop: T ends on the hook still, A starts from it
 const T1 = K(1860, [1.9, 1.05, -0.2], [-0.3, 5.2, -14], 64), F0 = K(0, F0POS, F0AT, F0FOV);
@@ -69,7 +69,7 @@ export function view(fIn: number): number[] {
   // E · the chief on his rock, from below, the glow of the star far behind; F · the troops roar: a fast pull up and back
   if (f < 703) { const at: V = [CHIEF_ROCK.x + 0.3, RT + 1.3, CHIEF_ROCK.z - 0.2];
     const v = P(f, [K(493, CE, at, 56), K(560, [845.2, CE[1] + 0.02, 9.55], at, 52), K(622, [844.5, CE[1] + 0.05, 9.5], at, 46),
-      K(660, [841.5, gy(841.5, 30) + 16.2, 30], [CHIEF_ROCK.x - 3, RT - 2.5, CHIEF_ROCK.z - 3], 46), K(703, [841.3, gy(841.3, 30.8) + 16.6, 30.8], [CHIEF_ROCK.x - 3.3, RT - 2.6, CHIEF_ROCK.z - 3.3], 47)]);
+      K(660, [841.5, gy(841.5, 30) + 17.6, 30], [828, RT - 4.5, 9], 46), K(703, [841.3, gy(841.3, 30.8) + 18.0, 30.8], [827.5, RT - 4.6, 9], 47)]);
     return plus(v, [0, 0, 0].map((_, i) => shake(f, 633, 0.12, 16)[i] + shake(f, 673, 0.1, 14)[i])); }
   // G · the guards, from the ground: the spears fall towards the lens one after another; H · a crash zoom between them onto the queen, who goes pale
   if (f < 791) return plus(P(f, [K(703, [1.05, 0.34, 2.6], [0.2, 1.35, -2.4], 62), K(748, [1.02, 0.32, 2.3], [0.2, 1.34, -2.4], 58),
@@ -104,11 +104,11 @@ export function view(fIn: number): number[] {
     return P(f, [K(1382, [-143.5, gy(-143.5, -61.5) + 2.4, -61.5], [-138.8, g + 0.9, -68.6], 50), K(1418, [-140.4, gy(-140.4, -59.6) + 2.4, -59.6], [-140.0, g + 1.0, -67.0], 46), K(1442, [-136.0, gy(-136.0, -56.3) + 3.8, -56.3], [-139.6, g + 0.8, -66.0], 50), K(1474, p, a, 55),
       K(1521, [p[0] + (a[0] - p[0]) * 0.03, p[1], p[2] + (a[2] - p[2]) * 0.03], a, 52)]); }
   // P · the east gate opens: the charge comes at the lens
-  if (f < 1598) return P(f, [K(1521, [76, 4.6, 0.8], [46, 3.6, 0], 42), K(1597, [69, 2.6, 0.4], [50, 2.0, 0], 48)]);
+  if (f < 1598) return P(f, [K(1521, [71, 4.4, 0.8], [46, 2.4, 0], 46), K(1597, [64.5, 2.5, 0.4], [50, 1.2, 0], 50)]);
   // Q · the hillside at dawn: a diagonal push as they flee, give up, and the chief ends up in his own banner
   if (f < 1678) return P(f, [K(1598, [814, gy(814, -4) + 6.5, -4], [827, gy(827, 7.5) + 1.2, 7.5], 56), K(1678, [821.5, gy(821.5, 0.5) + 2.6, 0.5], [828.5, gy(828.5, 7) + 1.4, 7.0], 50)]);
   // R · that night at the camp: behind the rebels, the star rising over the far fortress
-  if (f < 1735) return P(f, [K(1678, [836.5, gy(836.5, 13.5) + 1.5, 13.5], [800, gy(836.5, 13.5) + 2.6, 8.4], 56), K(1735, [836.1, gy(836.1, 13.4) + 1.45, 13.4], [800, gy(836.5, 13.5) + 3.0, 8.4], 52)]);
+  if (f < 1735) return P(f, [K(1678, [836.5, gy(836.5, 13.5) + 5.6, 13.5], [800, gy(836.5, 13.5) - 4.2, 14.2], 60), K(1735, [836.1, gy(836.1, 13.4) + 5.4, 13.4], [800, gy(836.5, 13.5) - 3.8, 14.2], 56)]);
   // S · FLIGHT: from the kite down its line to the reel; T · the general lets out line, the kite climbs, the lens lands on the hook still
   return P(f, [K(1735, [-1.4, 14.6, -9.6], [-3.6, 13.0, -19.2], 58),
     K(1768, [1.2, 7.6, -3.6], [-0.4, 4.5, -10.5], 58),

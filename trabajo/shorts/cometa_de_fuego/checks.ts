@@ -136,4 +136,10 @@ type A = ReturnType<typeof cast>["actors"][number];
   const uniq = [...new Set(frozen.map((s) => s.split(" ")[0]))];
   line(frozen.length === 0, "R10 nobody on screen holds still for 2 s", frozen.length ? `${frozen.length} windows; ${uniq.join(" ")} — ${frozen.slice(0, 8).join(", ")}` : "ok"); }
 
+// R14: an army on screen where the narration speaks of the troops (heads inside the frame, above the caption band)
+{ const out: string[] = []; let ok = true;
+  for (const [f, need] of [[580, 20], [630, 30], [690, 30], [1575, 30], [1590, 30], [1665, 30], [1725, 25]] as [number, number][]) { const v = views[f];
+    const n = casts[f].actors.filter((a) => { const q = proj(v, [a.at[0] + a.pose.hips[0] * a.S, a.at[1] + (a.pose.hips[1] + 1.4) * a.S, a.at[2] + a.pose.hips[2] * a.S]); return q && q[0] > 0 && q[0] < 1 && q[1] > 0 && q[1] < 1; }).length;
+    if (n < need) ok = false; out.push(`f${f} ${n}/${need}`); }
+  line(ok, "R14 an army, not a handful: soldiers on screen", out.join(", ")); }
 console.log(fails ? `RESULT: FAIL (${fails})` : "RESULT: PASS");

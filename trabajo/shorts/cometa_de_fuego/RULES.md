@@ -13,3 +13,4 @@ R10. Quality (calidad-animacion): visible actions, nobody frozen > 2 s, careful 
 R11. The object of a beat (kite, reel, star, horse) covers ≥ 8 % of the frame width when it is the subject.
 R12. The sacrifice of the horse is never shown: incense smoke covers the moment.
 R13. Night is blue and bright, never black; fires are the warm key.
+R14. (Nota del usuario, 17-12-2026: «habla de ejército pero no colocaste un ejército, solo algunos soldados».) When the narration speaks of the troops, the soldiers or the army, the frame shows an ARMY, not a handful: ≥ 30 soldiers on screen in the roar (E/F), the charge out of the gate (P) and the surrender (Q), ≥ 15 rebels round the fire in R. Crowds are rows of cards on the real ground, each with a torch, a spear or a flag, each moving (pump, sway, run).

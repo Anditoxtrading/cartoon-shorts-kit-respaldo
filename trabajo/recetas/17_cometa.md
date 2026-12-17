@@ -58,3 +58,17 @@ Fecha: 17 de diciembre de 2026 · Carpeta: shorts/cometa_de_fuego/ · Duración:
 ## Qué hacer mejor en el siguiente
 - Probar cada plano con 3–4 fotogramas a 540 antes de la hoja completa. Aquí la hoja de 1 de cada 24 f sacó 8 planos malos que los checks no ven.
 - Los sets con taludes (murallas de tierra) se filman de frente o desde lejos: de cerca, los terrones de nieve parecen piedras low-poly.
+
+## Nota del usuario tras la entrega (17-12-2026): «habla de ejército pero no colocaste un ejército»
+- Nueva regla **R14** con check: ≥ 30 soldados con la cabeza en cuadro en el rugido (580/630/690), la carga (1575/1590) y la rendición (1665), y ≥ 25 en el campamento de noche (1725). Resultado: 59, 53, 64, 41, 41, 42 y 36.
+- Herramientas nuevas en actuacion.ts:
+  - `grid()`: filas de figuras delante de una cámara fija, más anchas con la profundidad, con jitter y huecos alrededor de rocas y tiendas;
+  - `ranks()`: filas en ejes del mundo;
+  - `runStand()`: corre y luego se queda, girando poco a poco hacia cámara.
+- **El ejército real lleva uniforme propio** (`TROPA`: casaca roja, casco de bronce, banderas rojas con sol dorado) para que nunca se mezcle con los rebeldes marrones. Un revisor los confundió.
+- **Ejército a la vista:**
+  - cámara E subida a 1,25 m para ver por encima de la roca;
+  - grúa que apunta al centro de la multitud;
+  - campamento nocturno visto desde 5,6 m de alto.
+- **La estrella lejana era un disco blanco** (sprite aditivo con niebla) y se leía como la luna. Ahora es una estrella dorada opaca con borde (blending normal, sin niebla).
+- **Sonido:** el ejército marcha como textura (máx. 3 pasos por fotograma) más un retumbo grave en la carga. Nunca voces.

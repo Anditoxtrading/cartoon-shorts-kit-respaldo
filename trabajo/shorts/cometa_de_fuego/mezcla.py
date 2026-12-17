@@ -41,7 +41,11 @@ for f in range(30, F, 53):
     if shots[f] in ('E', 'F', 'Q', 'R') and r.random() < 0.5: add(f + r.uniform(0, 10), 'tela', fx.whoosh(0.5), 0.006, r.uniform(-0.7, 0.7))
     if shots[f] in ('O',) and r.random() < 0.6: add(f + r.uniform(0, 10), 'pájaro', fx.chirp(0.06, 3000, 3900), 0.004, r.uniform(-0.8, 0.8))
 # ---- footfalls (from the feet in actuacion.ts): snow everywhere
-for f, key, pn in E['steps']: add(f, 'paso', fx.scrape(0.1), 0.011, 0.6 * pn)
+from collections import Counter
+per = Counter(); crowdy = Counter(f for f, _, _ in E['steps'])
+for f, key, pn in E['steps']:  # the army marches as a texture: at most 3 footfalls per frame, a little softer when many
+    if per[f] >= 3: continue
+    per[f] += 1; add(f, 'paso', fx.scrape(0.1), 0.011 if crowdy[f] <= 3 else 0.008, 0.6 * pn)
 # ---- A, B, S, T: the reel tugged, the line hums in the wind, the queen's finger, the kite flapping
 for f in Bt['tug']: add(f, 'carrete', fx.creak(0.35, 300, True), 0.025, 0.2); add(f + 14, 'cuerda', fx.whoosh(0.3), 0.012, -0.2)
 for f0 in (0, 1735):
@@ -58,7 +62,7 @@ add(E['impact'] + 6, 'humo', fx.drag(2.5), 0.02)
 add(Bt['raise'], 'brazo', fx.whoosh(0.25), 0.015); add(Bt['slit'], 'tajo', fx.whoosh(0.3), 0.02); add(Bt['wide'], 'brazos', fx.whoosh(0.35), 0.015)
 rumble = fx.lp(r.normal(size=int(2.2 * sr)), 260) * fx.env(int(2.2 * sr), 0.15, 0.9); add(Bt['roar'], 'estruendo', rumble, 0.05)
 for k in range(8): add(Bt['roar'] + 4 + k * 4 + r.uniform(0, 3), 'lanza', fx.tick(), 0.01, r.uniform(-0.7, 0.7))
-add(B['temblo'], 'temblor', fx.boom(1.6), 0.06); add(E['tentFall'], 'tienda', fx.drag(1.0), 0.03); add(E['tentFall'] + 10, 'tienda', fx.thud(False), 0.04)
+add(B['temblo'] + 8, 'temblor', fx.boom(1.6), 0.05); add(E['tentFall'], 'tienda', fx.drag(1.0), 0.03); add(E['tentFall'] + 10, 'tienda', fx.thud(False), 0.04)
 # ---- G, H: three spears drop one after the other; the queen goes pale (a low shimmer)
 for f, key in E['poleHits']:
     if key.startswith('sp'): add(f, 'lanza', fx.thud(False), 0.05, 0.1); add(f + 1, 'madera', fx.tick(), 0.03)
@@ -79,6 +83,8 @@ add(Bt['incense'], 'incienso', fx.drag(3.0), 0.015); add(E['fadeHorse'], 'humo',
 # ---- P, Q, R: the gate doors swing; the charge (drum rumble); the banners dropped; the chief wrapped up
 add(E['doorsStart'], 'puertas', fx.creak(1.6, 90), 0.06); add(E['doorsStart'] + 30, 'puertas', fx.thud(True), 0.05)
 for k in range(10): add(Bt['charge'] + k * 7, 'carga', fx.thud(False), 0.02, r.uniform(-0.4, 0.4))
+n_ = int(2.4 * sr); march = fx.lp(r.normal(size=n_), 170) * np.minimum(1, np.arange(n_) / (0.3 * sr)) * np.exp(-np.maximum(0, np.arange(n_) - 1.6 * sr) / (0.4 * sr)); add(Bt['charge'] - 2, 'ejército', march, 0.05)
+for k in range(16): add(1600 + k * 4 + r.uniform(0, 2), 'tropa', fx.thud(False), 0.012, r.uniform(-0.6, 0.6))
 for k in range(4): add(B['huyeron'] + k * 2, 'bandera', fx.thud(False), 0.03, r.uniform(-0.5, 0.5))
 add(Bt['hands'], 'manos', fx.whoosh(0.3), 0.012); add(E['wrapAt'], 'envuelto', fx.scrape(0.6), 0.03); add(E['wrapAt'] + 18, 'mareo', fx.chirp(0.6, 900, 500), 0.008)
 add(Bt['cower'], 'miedo', fx.whoosh(0.3), 0.012)

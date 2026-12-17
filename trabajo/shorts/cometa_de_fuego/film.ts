@@ -27,6 +27,10 @@ const glowT = canvasTex(256, 256, (c) => { const g = c.createRadialGradient(128,
 const starT = canvasTex(256, 256, (c) => { const g = c.createRadialGradient(128, 128, 6, 128, 128, 128); g.addColorStop(0, "rgba(255,250,220,.9)"); g.addColorStop(0.4, "rgba(255,220,150,.35)"); g.addColorStop(1, "rgba(255,200,120,0)");
   c.fillStyle = g; c.fillRect(0, 0, 256, 256); c.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 26 : 70, a = -Math.PI / 2 + (i * Math.PI) / 5; c.lineTo(128 + r * Math.cos(a), 128 + r * Math.sin(a)); } c.closePath();
   c.fillStyle = "#fff6d0"; c.shadowColor = "#ffc860"; c.shadowBlur = 24; c.fill(); });
+/** the far star over the fortress: drawn opaque (normal blending), a gold five-point star with a thin rim and a faint halo, so it never reads as the moon */
+const farT = canvasTex(256, 256, (c) => { const g = c.createRadialGradient(128, 128, 20, 128, 128, 128); g.addColorStop(0, "rgba(255,236,170,.35)"); g.addColorStop(1, "rgba(255,220,150,0)");
+  c.fillStyle = g; c.fillRect(0, 0, 256, 256); c.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 30 : 78, a = -Math.PI / 2 + (i * Math.PI) / 5; c.lineTo(128 + r * Math.cos(a), 128 + r * Math.sin(a)); } c.closePath();
+  c.fillStyle = "#ffe27a"; c.fill(); c.lineWidth = 5; c.strokeStyle = "#d08a1c"; c.stroke(); });
 const flagT = canvasTex(256, 192, (c) => { c.fillStyle = "#c8282a"; c.fillRect(0, 0, 256, 192); c.strokeStyle = "#f2c230"; c.lineWidth = 14; c.strokeRect(7, 7, 242, 178); c.fillStyle = "#f2c230"; c.beginPath(); c.arc(128, 96, 34, 0, 7); c.fill(); });
 const rebelT = canvasTex(128, 256, (c) => { c.fillStyle = "#16141a"; c.fillRect(0, 0, 128, 256); c.fillStyle = "#b8282a"; c.beginPath(); c.arc(64, 100, 36, 0, 7); c.fill(); c.strokeStyle = "#e8c060"; c.lineWidth = 6; c.strokeRect(4, 4, 120, 248); });
 const sprite = (map: THREE.Texture, color = "#ffffff", fog = false) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map, color, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog, toneMapped: false })); s.visible = false; return s; };
@@ -68,7 +72,7 @@ export async function film(scene: THREE.Scene, gl: THREE.WebGLRenderer, cam: THR
   const crLight = new THREE.PointLight("#ff8a3a", 0, 18, 1.4); crLight.position.set(CRATER.x, groundY(CRATER.x, CRATER.z) + 1.2, CRATER.z); scene.add(crLight);
   // ---- the far glow of the fallen star (rows E, F, R) and the star the kite becomes (rows L, R) ----
   const farGlow = sprite(glowT, "#ff9a50"); scene.add(farGlow);
-  const kStar = sprite(starT); scene.add(kStar); const farStar = sprite(starT); scene.add(farStar);
+  const kStar = sprite(starT); scene.add(kStar); const farStar = new THREE.Sprite(new THREE.SpriteMaterial({ map: farT, transparent: true, depthWrite: false, fog: false, toneMapped: false })); farStar.visible = false; scene.add(farStar);
   // ---- row F: snow shaken off the pines, and the tent by the gate ----
   const snowG = new THREE.BufferGeometry(); snowG.setAttribute("position", new THREE.BufferAttribute(new Float32Array(400 * 3), 3));
   const snowP = new THREE.Points(snowG, new THREE.PointsMaterial({ color: "#f4f6ff", size: 0.05, transparent: true, depthWrite: false })); snowP.frustumCulled = false; snowP.visible = false; scene.add(snowP);
@@ -197,7 +201,7 @@ export async function film(scene: THREE.Scene, gl: THREE.WebGLRenderer, cam: THR
     // ---- far glows ----
     farGlow.visible = st.glowFar > 0; farStar.visible = st.starFar > 0;
     if (farGlow.visible) { const d = new THREE.Vector3(CRATER.x - cam.position.x, 0, CRATER.z - cam.position.z).normalize(); d.y = 0.02; farGlow.position.copy(cam.position).addScaledVector(d.normalize(), 700); farGlow.scale.setScalar(140); farGlow.material.opacity = 0.55 * st.glowFar * (0.9 + 0.1 * Math.sin(f * 0.2)); }
-    if (farStar.visible) { const d = new THREE.Vector3(-cam.position.x, 0, -cam.position.z).normalize(); d.y = 0.16; farStar.position.copy(cam.position).addScaledVector(d.normalize(), 600); farStar.scale.setScalar(60 + 6 * Math.sin(f * 0.3)); farStar.material.opacity = 1; }
+    if (farStar.visible) { const d = new THREE.Vector3(-cam.position.x, 0, -cam.position.z).normalize(); d.y = 0.16; farStar.position.copy(cam.position).addScaledVector(d.normalize(), 600); farStar.scale.setScalar(95 + 8 * Math.sin(f * 0.3)); farStar.material.opacity = 1; }
     // ---- the snow off the pines and the tent by the gate ----
     snowP.visible = st.snowfall >= 0 && st.snowfall < 70;
     if (snowP.visible) { const pa = snowG.attributes.position as THREE.BufferAttribute, rt = new THREE.Vector3().crossVectors(fwd, up).normalize();
