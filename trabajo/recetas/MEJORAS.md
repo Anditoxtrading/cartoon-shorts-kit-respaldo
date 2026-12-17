@@ -195,3 +195,6 @@ Medir antes de mirar: R14-R17 en `shorts/rodas_barro/checks.ts`, reutilizables.
   - Si hay que contar algo (5 y 4, 8, 10 círculos), los objetos van separados, sin taparse y fuera de la franja de subtítulos. Cada unidad se marca con un gesto o un salto.
 - (Carta canta, revisor) **El bucle se mira con la tira de los últimos 12 + primeros 6 fotogramas antes del render final:** cualquier prop que cambie (la venda) rompe el cierre.
 - (Carta canta) **Hoja de prueba a 540 (1 de cada 24 f, ~30 s) antes de cada máster:** se encontraron cuatro rondas de encuadres malos (cabezas cortadas, actores pegados a la lente) que los checks no ven.
+- (Cometa de fuego, revisor) **Objetos de luz (estrellas, destellos):** su tamaño se calcula con la distancia a la cámara (fracción fija del alto del cuadro), nunca en metros fijos. Si no, un sprite de 10 m pegado a la cámara llena el cuadro de blanco.
+- (Cometa de fuego) **Después de andar, el cuerpo vuelve a cámara poco a poco (12 f):** un giro instantáneo hace saltar lo que lleva en la mano (antorcha, espada) 0,6 m en un fotograma. Lo mide el check de saltos de postes.
+- (Cometa de fuego, revisor) **Taludes y murallas de tierra se filman de frente o desde lejos:** de cerca los terrones de nieve parecen rocas low-poly.
