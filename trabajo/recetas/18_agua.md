@@ -1,4 +1,5 @@
 # Receta 18 – El agua del Ganges
+Estado: **aprobado por el usuario** («Aprobado», 17-12-2026).
 Fecha: 17 de diciembre de 2026 · Carpeta: shorts/agua_del_ganges/ · Duración: 62,4 s (1872 f) · Render: motor propio (run.cjs, ANGLE), máster 1080 en una pasada (34 min, ~0,9 f/s)
 
 ## Idea y guion
