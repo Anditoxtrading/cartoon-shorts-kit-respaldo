@@ -1,11 +1,11 @@
 """El aviso de "me gusta": la columna de botones de un video corto (me gusta, comentar, guardar, compartir) aparece a la
-derecha a mitad del video; un toque pulsa el corazón (se pone rojo y salta) y luego compartir; la columna se va. Sin pausa.
+izquierda a mitad del video; un toque pulsa el corazón (se pone rojo y salta) y luego compartir; la columna se va. Sin pausa.
 Iconos dibujados aquí (no los oficiales de ninguna plataforma) y sin cifras: solo los nombres de los botones.
 
 Uso: python marca/me_gusta.py   ->  marca/me_gusta/000.png ... (RGBA, 200x760, 104 fotogramas = 3,5 s) y marca/me_gusta_hoja.png
-Se pone encima del video en la codificación (entrega.py de cada corto) en x = 866, y = ME_GUSTA_Y (820 por defecto, a la altura de los botones reales: la
+Se pone encima del video en la codificación (entrega.py de cada corto) en x = 14 (izquierda; 866 con SIDE = 1), y = ME_GUSTA_Y (820 por defecto, a la altura de los botones reales: la
 columna acaba en y 1580, por encima de los subtítulos de y 1350). El corto elige ME_GUSTA_F, el fotograma donde empieza:
-un momento a mitad del video con el lado derecho libre (cielo, mar, techo).
+un momento a mitad del video con ese lado libre (cielo, mar, techo).
 """
 import math, os, subprocess, sys
 from PIL import Image
@@ -16,6 +16,7 @@ from logo import f, CHROME
 W, H, N = 200, 760, 104
 OUT = os.path.join(logo.OUT, "me_gusta")
 CX, R = 100, 50
+SIDE = -1                                 # -1: a la izquierda del video (entra y sale por la izquierda); 1: a la derecha
 ROWS = [(170, "heart", "Me gusta"), (320, "comment", "Comentar"), (470, "save", "Guardar"), (620, "share", "Compartir")]
 TAPS = {"heart": 20, "comment": 42, "save": 62, "share": 80}   # la mascota cae en cada botón (mezcla.py usa los mismos)
 KEEP = {"heart", "share"}                  # los que se quedan pulsados
@@ -35,7 +36,7 @@ def smooth(x): return x * x * (3 - 2 * x)
 
 def frame(t):
     show = smooth(ramp(t, 0, 10)) * (1 - smooth(ramp(t, 92, 103)))
-    g = [f'<g opacity="{f(show)}" transform="translate({f(30 * (1 - show))},0)">']
+    g = [f'<g opacity="{f(show)}" transform="translate({f(SIDE * 30 * (1 - show))},0)">']
     for y, kind, label in ROWS:
         tap = TAPS.get(kind)
         on = tap is not None and t >= tap + 3 and kind in KEEP
@@ -82,7 +83,7 @@ def mascot(t):
             k = ramp(t, 86, 98); y = tops[i] - 60 * math.sin(math.pi * k)
     land = min([abs(t - L) for L in lands]) if not air else 9
     sq = 1 - 0.22 * max(0, 1 - land / 3) if land < 3 else 1   # aplasta al caer
-    x = CX + 90 * smooth(ramp(t, 86, 98))
+    x = CX + SIDE * 90 * smooth(ramp(t, 86, 98))
     cy = -(3.9 * r)                         # el dibujo va con los pies en 0
     body = logo.character(0, cy, r, bottom=f(-1.0 * r))
     legs = (f'<path d="M{f(-0.32 * r)},{f(-1.05 * r)} L{f(-0.38 * r)},0 M{f(0.32 * r)},{f(-1.05 * r)} L{f(0.38 * r)},0" stroke="{logo.INK}" '
