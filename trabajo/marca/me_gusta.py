@@ -2,9 +2,9 @@
 derecha a mitad del video; un toque pulsa el corazón (se pone rojo y salta) y luego compartir; la columna se va. Sin pausa.
 Iconos dibujados aquí (no los oficiales de ninguna plataforma) y sin cifras: solo los nombres de los botones.
 
-Uso: python marca/me_gusta.py   ->  marca/me_gusta/000.png ... (RGBA, 200x760, 66 fotogramas = 2,2 s) y marca/me_gusta_hoja.png
-Se pone encima del video en la codificación (entrega.py de cada corto) en x = 866, y = ME_GUSTA_Y (520 por defecto: la
-columna acaba en y 1280, por encima de los subtítulos de y 1350). El corto elige ME_GUSTA_F, el fotograma donde empieza:
+Uso: python marca/me_gusta.py   ->  marca/me_gusta/000.png ... (RGBA, 200x760, 104 fotogramas = 3,5 s) y marca/me_gusta_hoja.png
+Se pone encima del video en la codificación (entrega.py de cada corto) en x = 866, y = ME_GUSTA_Y (820 por defecto, a la altura de los botones reales: la
+columna acaba en y 1580, por encima de los subtítulos de y 1350). El corto elige ME_GUSTA_F, el fotograma donde empieza:
 un momento a mitad del video con el lado derecho libre (cielo, mar, techo).
 """
 import math, os, subprocess, sys
@@ -13,11 +13,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import logo
 from logo import f, CHROME
 
-W, H, N = 200, 760, 66
+W, H, N = 200, 760, 104
 OUT = os.path.join(logo.OUT, "me_gusta")
 CX, R = 100, 50
 ROWS = [(170, "heart", "Me gusta"), (320, "comment", "Comentar"), (470, "save", "Guardar"), (620, "share", "Compartir")]
-TAPS = {"heart": 12, "comment": 24, "save": 36, "share": 48}   # la mascota cae en cada botón (mezcla.py usa los mismos)
+TAPS = {"heart": 20, "comment": 42, "save": 62, "share": 80}   # la mascota cae en cada botón (mezcla.py usa los mismos)
 KEEP = {"heart", "share"}                  # los que se quedan pulsados
 RED = "#FF2D55"
 ICON = {  # dibujados en una caja de 24 x 24
@@ -34,7 +34,7 @@ def smooth(x): return x * x * (3 - 2 * x)
 
 
 def frame(t):
-    show = smooth(ramp(t, 0, 8)) * (1 - smooth(ramp(t, 56, 65)))
+    show = smooth(ramp(t, 0, 10)) * (1 - smooth(ramp(t, 92, 103)))
     g = [f'<g opacity="{f(show)}" transform="translate({f(30 * (1 - show))},0)">']
     for y, kind, label in ROWS:
         tap = TAPS.get(kind)
@@ -73,16 +73,16 @@ def mascot(t):
     tops = [y - R for y, _, _ in ROWS]      # donde apoya los pies
     lands = [TAPS[k] for _, k, _ in ROWS]
     if t < lands[0]:                        # cae desde arriba del cuadro
-        k = ramp(t, 3, lands[0]); y = -60 + (tops[0] + 60) * k * k; air = 1
+        k = ramp(t, 6, lands[0]); y = -60 + (tops[0] + 60) * k * k; air = 1
     else:
         i = max(j for j in range(len(lands)) if t >= lands[j]); y, air = tops[i], 0
-        if i + 1 < len(lands) and t > lands[i + 1] - 10:   # salto al siguiente: 10 f de vuelo en arco
-            k = ramp(t, lands[i + 1] - 10, lands[i + 1]); y = tops[i] + (tops[i + 1] - tops[i]) * k - 55 * math.sin(math.pi * k); air = 1
-        elif i == len(lands) - 1 and t > 52:               # se despide con un saltito hacia la derecha
-            k = ramp(t, 52, 62); y = tops[i] - 60 * math.sin(math.pi * k)
+        if i + 1 < len(lands) and t > lands[i + 1] - 13:   # salto al siguiente: 13 f de vuelo en arco
+            k = ramp(t, lands[i + 1] - 13, lands[i + 1]); y = tops[i] + (tops[i + 1] - tops[i]) * k - 55 * math.sin(math.pi * k); air = 1
+        elif i == len(lands) - 1 and t > 86:               # se despide con un saltito hacia la derecha
+            k = ramp(t, 86, 98); y = tops[i] - 60 * math.sin(math.pi * k)
     land = min([abs(t - L) for L in lands]) if not air else 9
     sq = 1 - 0.22 * max(0, 1 - land / 3) if land < 3 else 1   # aplasta al caer
-    x = CX + 90 * smooth(ramp(t, 52, 62))
+    x = CX + 90 * smooth(ramp(t, 86, 98))
     cy = -(3.9 * r)                         # el dibujo va con los pies en 0
     body = logo.character(0, cy, r, bottom=f(-1.0 * r))
     legs = (f'<path d="M{f(-0.32 * r)},{f(-1.05 * r)} L{f(-0.38 * r)},0 M{f(0.32 * r)},{f(-1.05 * r)} L{f(0.38 * r)},0" stroke="{logo.INK}" '
@@ -104,7 +104,7 @@ def shoot_all():
         im = Image.open(png).convert("RGBA"); assert im.size == (W, H), im.size; im.save(png)
     os.remove(page)
     # hoja de prueba sobre un fondo de cielo
-    pick = [6, 10, 13, 17, 21, 25, 31, 37, 43, 49, 54, 58, 63]
+    pick = [8, 14, 20, 24, 34, 42, 46, 56, 62, 72, 80, 84, 92, 98]
     sheet = Image.new("RGB", (W * len(pick), H), "#5b86a8")
     for i, t in enumerate(pick):
         im = Image.open(os.path.join(OUT, f"{t:03d}.png")); sheet.paste(im, (i * W, 0), im)

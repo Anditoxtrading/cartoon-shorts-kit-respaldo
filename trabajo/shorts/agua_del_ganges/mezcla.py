@@ -102,10 +102,10 @@ for f in Bt['knock']: add(f, 'gong', fx.shimmer(1.6), 0.05, 0.3); add(f, 'golpe'
 for f in Bt['rise']: add(f, 'levanta', fx.whoosh(0.25), 0.01, 0.3)
 add(Bt['bagUp'], 'odre', fx.squelch(), 0.012, 0.4); add(Bt['brow'], 'ceja', fx.chirp(0.12, 1800, 2400), 0.006)
 # ---- the "me gusta" column (entrega.py lays it at the same frame): the little ZUNARA drops on the heart and hops down the buttons;
-# a soft tap on each landing (taps at +12 +24 +36 +48 as in marca/me_gusta.py), a little chime when the heart turns red
-ME_GUSTA_F = 1255
-for k, dt in enumerate((12, 24, 36, 48)): add(ME_GUSTA_F + dt, 'toque', fx.pop(True), 0.014 if k in (0, 3) else 0.009, 0.6)
-add(ME_GUSTA_F + 15, 'brillo', fx.shimmer(0.6), 0.008, 0.6)
+# a soft tap on each landing (taps at +20 +42 +62 +80 as in marca/me_gusta.py), a little chime when the heart turns red
+ME_GUSTA_F = 1254
+for k, dt in enumerate((20, 42, 62, 80)): add(ME_GUSTA_F + dt, 'toque', fx.pop(True), 0.014 if k in (0, 3) else 0.009, 0.6)
+add(ME_GUSTA_F + 23, 'brillo', fx.shimmer(0.6), 0.008, 0.6)
 # ---- cuts: a soft air at each place change; the flights: a long soft rush under each one
 for c in E['cuts'][1:]: add(c, 'aire', fx.whoosh(0.35), 0.01)
 for a, b in E['flights']:

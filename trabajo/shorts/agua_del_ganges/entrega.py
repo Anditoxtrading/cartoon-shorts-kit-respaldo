@@ -4,8 +4,8 @@ from pathlib import Path
 import subprocess as sp, json
 p = Path('out/agua'); d = Path(__file__).parent
 mix = d / 'audio/mix.wav'; F = 1872
-# the "me gusta" column (marca/me_gusta.py): 66 frames on the right over the open sea, the little ZUNARA hops on each button; no pause (mezcla.py has the same frame)
-ME_GUSTA_F, ME_GUSTA_XY = 1255, (866, 520)
+# the "me gusta" column (marca/me_gusta.py): 104 frames low on the right over the open sea (words there end before x 916), the little ZUNARA hops on each button; no pause (mezcla.py has the same frame)
+ME_GUSTA_F, ME_GUSTA_XY = 1254, (866, 820)
 final = Path('deliver/El_agua_del_Ganges.mp4'); tmp = p / 'codificacion.mp4'
 for f in range(F): assert (p / 'film1080' / f'{f}.jpg').is_file(), f
 cmd = ['ffmpeg', '-v', 'error', '-nostdin', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', 'pipe:0', '-i', str(mix), '-itsoffset', f'{ME_GUSTA_F / 30:.4f}', '-framerate', '30', '-i', 'marca/me_gusta/%03d.png',
