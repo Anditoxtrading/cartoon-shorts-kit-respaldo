@@ -5,6 +5,7 @@ Fecha: 17 de diciembre de 2026 · Carpeta: shorts/agua_del_ganges/ · Duración:
 ## Idea y guion
 - **Hook:** «Llenó tres jarras de plata más grandes que un hombre y las subió a un barco rumbo a Londres». Madho Singh II de Jaipur, coronación de Eduardo VII (1902). Fuentes en SOURCES.md.
 - **Gran exageración:** la jarra cortada en sección que se llena hasta arriba (más de 4.000 litros) y el rey que tapa la copa con la mano ante el agua inglesa.
+- **Aviso de me gusta:** columna de botones con la mini mascota ZUNARA, f1255–1320 sobre el mar (pedido por el usuario tras la aprobación).
 - **Cierre en bucle:** de vuelta en el muelle, golpea la jarra vacía, manda llenarlas otra vez y el gancho de la grúa vuelve a la posición del fotograma 0.
 - **Palabras del guion:** 234, con la voz del usuario.
 

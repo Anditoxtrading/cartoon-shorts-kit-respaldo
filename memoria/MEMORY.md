@@ -10,3 +10,4 @@
 - [Marca ZUNARA](zunara-marca.md) — page name, mascot with magnifier and brand colours in marca/
 - [Ejército = multitud](ejercito-multitud.md) — if the script says army/soldiers, ≥30 on screen in ranks; two sides in different colours
 - [Calidad de animación](calidad-animacion.md) — vertidos visibles, personajes vivos, cortes cuidados, ≥3 tomas épicas por corto
+- [Botón me gusta](boton-me-gusta.md) — columna de botones a mitad del video con la mini mascota ZUNARA saltando; sin pausa

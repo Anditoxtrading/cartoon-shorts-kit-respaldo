@@ -4,10 +4,12 @@ from pathlib import Path
 import subprocess as sp, json
 p = Path('out/agua'); d = Path(__file__).parent
 mix = d / 'audio/mix.wav'; F = 1872
+# the "me gusta" column (marca/me_gusta.py): 66 frames on the right over the open sea, the little ZUNARA hops on each button; no pause (mezcla.py has the same frame)
+ME_GUSTA_F, ME_GUSTA_XY = 1255, (866, 520)
 final = Path('deliver/El_agua_del_Ganges.mp4'); tmp = p / 'codificacion.mp4'
 for f in range(F): assert (p / 'film1080' / f'{f}.jpg').is_file(), f
-cmd = ['ffmpeg', '-v', 'error', '-nostdin', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', 'pipe:0', '-i', str(mix),
-       '-filter_complex', '[0:v]scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p,setsar=1,split=2[sin][sub];[sin]scale=216:384:flags=area[qa];[sub]ass=out/agua/es.ass[cc]',
+cmd = ['ffmpeg', '-v', 'error', '-nostdin', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', 'pipe:0', '-i', str(mix), '-itsoffset', f'{ME_GUSTA_F / 30:.4f}', '-framerate', '30', '-i', 'marca/me_gusta/%03d.png',
+       '-filter_complex', f'[0:v]scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p,setsar=1,split=2[sin][sub];[sin]scale=216:384:flags=area[qa];[sub][2:v]overlay={ME_GUSTA_XY[0]}:{ME_GUSTA_XY[1]}:eof_action=pass:format=auto[ov];[ov]ass=out/agua/es.ass[cc]',
        '-map', '[cc]', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-g', '60', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709',
        '-c:a', 'aac', '-b:a', '192k', '-shortest', '-metadata', 'title=El agua del Ganges', '-movflags', '+faststart', str(tmp),
        '-map', '[qa]', '-an', '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '12', str(p / 'revision.mp4')]

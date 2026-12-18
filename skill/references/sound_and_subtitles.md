@@ -64,7 +64,7 @@ Purpose: the numbers for the voice, the word clock, the mix, the word-by-word su
   ```
   Look at every `flaw_XX.jpg` sheet; fix real faults, mark intended pops as `planned` in the meta file.
 - Deliver `name_<lang>_1080.mp4` (1080x1920, 30 fps) per language, **always with its thumbnail (§8)**, plus a note with title, description, 3-5 hashtags and a pinned comment with a dividing question in each language; credits for music and effects if any.
-- No call to action. **Never publish or upload anything**: the user uploads.
+- No spoken call to action; the "me gusta" column (SKILL.md, step 8) is the only one. **Never publish or upload anything**: the user uploads.
 
 ## 8. Thumbnail (mandatory with every final video)
 - The text and the faces must fit in the 3:4 crop (y 240-1680): first line of text at y ≥ 280. A half-blurred background behind the text helps it at 120 px.

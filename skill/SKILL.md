@@ -132,13 +132,14 @@ Between stops, decide with the references and keep going.
 - Sound: cue times come from the animation code (frame / 30), never typed by hand. `audio/sound.py` mixes the voice untouched, effects on their frames, music about 20 LU under the voice. Effects come from the user's own CC0 library (`audio/sfxlib.py`); no effect that sounds like a voice. No library: `audio/synth.py`.
 - `python audio/word_check.py …` on the mix and on the final file: no word may be lost under an effect.
 - One review pass: a contact sheet of the whole video, `flaw_scan.py`, the loop strip (last 12 frames + first 6), the loudness. Fix what is serious, once.
+- **The "me gusta" column, always (user's request, 2026-12-17):** at mid-video, with no pause, a column of round buttons (me gusta, comentar, guardar, compartir; drawn icons, no platform logos, no fake counts) fades in on the right and the tiny ZUNARA mascot drops on the heart (it turns red) and hops down pressing each button, then leaves: `python marca/me_gusta.py` (66 frames, 2.2 s, 200x760). It is laid over the frames at encode time in `entrega.py` (`overlay` at x 866, y 520, from `ME_GUSTA_F`) under the subtitles, with soft taps in `mezcla.py` at the same frames. Pick `ME_GUSTA_F` between 35 % and 70 % of the video, in a calm beat (never the payoff line) whose right side stays free for 2.2 s (sky, sea, ceiling); check it on a crop of the final file.
 - **Thumbnail, always:** the final video is never delivered without one. Make it before stop 4 without being asked, and attach it in the same message as the video (how: `references/sound_and_subtitles.md` §8).
 - **Stop 4:** hand over the files (video + thumbnail + note) with a three-line summary: what passes and what does not, with numbers. Never publish or upload anything.
 
 ## Rules that are never broken
 - Characters are 2D cards: the face always to camera, the body turns only around the vertical axis. Never a 3D volume puppet.
 - Everything sharp (blur only towards the edges, and only sometimes). Varied colour, no sepia cast; no purple or dirty-pink cast on walls and skies.
-- Word-by-word subtitles always on. No on-screen text except signs that belong to the world (the thumbnail does carry text). No call to action.
+- Word-by-word subtitles always on. No on-screen text except signs that belong to the world (the thumbnail does carry text). No spoken call to action; the only one is the "me gusta" column (below).
 - Music very low; no sound effect that sounds like a voice.
 - The final video is always delivered with its thumbnail attached.
 - What the user approved is not touched again. At most two rounds per piece, and only for serious faults.
