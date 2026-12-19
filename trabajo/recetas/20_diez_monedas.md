@@ -1,5 +1,5 @@
 # Receta 20 – Las diez monedas
-Estado: entregado, pendiente de la opinión del usuario.
+Estado: entregado y tomado por el autor como **referencia de calidad** (19-12-2026): los siguientes videos deben quedar así de bien, sin buscar mejoras.
 Fecha: 19 de diciembre de 2026 · Carpeta: shorts/diez_monedas/ · Duración: 61,9 s (1856 f) · Render: motor propio (run.cjs, ANGLE), máster 1080 en varias pasadas por los reinicios de la GPU (ver «Qué falló»); de 0,8 s/f en planos sencillos a ~9 s/f con la multitud
 
 ## Idea y guion

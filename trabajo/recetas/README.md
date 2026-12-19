@@ -2,9 +2,9 @@
 
 Una receta por video: `NN_nombre.md`. Se escribe al terminar cada video y se lee ANTES de empezar el siguiente.
 
-Regla de la carpeta: **cada video tiene que ser mejor que el anterior.**
+Regla de la carpeta (desde el 19-12-2026): **cada video tiene que quedar igual de bien que `20_diez_monedas.md`**, con su mismo método. Ya no se declaran mejoras.
 - Antes de empezar un video nuevo: leer `MEJORAS.md` y la última receta.
-- Cada video se propone al menos 1 mejora concreta y medible sobre el anterior.
+- (Hasta el video 20 cada video se proponía 1 mejora medible; ya no se hace.)
 - Al terminar: llenar la receta (plantilla.md) y actualizar `MEJORAS.md`.
 
 Archivos:

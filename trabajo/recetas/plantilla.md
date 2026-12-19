@@ -25,11 +25,11 @@ Fecha: · Carpeta: shorts/<name>/ · Duración: · Render: tiempo total
 ## Checkers (números reales)
 - camera_check / contacts / flaw_scan / loudness: PASS/FAIL + cifras
 
-## Qué mejoré respecto al video anterior (medible)
+## Igual que la referencia (20_diez_monedas): qué se cumplió y con qué números
 -
 
 ## Qué falló / errores nuevos (→ known_errors)
 -
 
-## Qué hacer mejor en el siguiente
+## Notas del autor convertidas en reglas
 -

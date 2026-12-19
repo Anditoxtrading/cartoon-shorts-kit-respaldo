@@ -1,5 +1,7 @@
 # Mejoras acumuladas (leer antes de cada video)
 
+> **Desde el 19-12-2026 (nota del autor): no más mejoras.** La referencia es *Las diez monedas* (`recetas/20_diez_monedas.md`, `shorts/diez_monedas/`, `deliver/Las_diez_monedas.mp4`). Cada video nuevo debe quedar así de bien, con el mismo método: hoja de producción por palabra ancla, tres fotos aprobadas, `checks.ts` en PASS (copiar el de diez_monedas), hoja de prueba a 540 (1 de cada 24 f + palabras ancla) con una ronda de revisor independiente, render en tandas, mezcla con R16 (sin siseo), `word_check`, miniatura con fotograma propio. Lo de abajo son las reglas aprendidas, que se siguen cumpliendo.
+
 ## Reglas aprendidas (cada nota se convierte en regla + check)
 - **Preferencia permanente del autor.** Para los próximos cortos, usar la cámara y los escenarios de `08_escaleras_del_faro.md` como referencia aprobada. Conservar el puerto V2 como complemento. Revisar paralaje, escala, iluminación, materiales y reflejos durante los recorridos.
 - **Diseño de personajes.** Seguir la ficha original del kit incluso al reutilizar el mundo del faro. Partir del reparto base de `examples/pirate_ship/`. Comprobar en primer plano y cuerpo entero las proporciones, los ojos y el trazo frente a `references/character_sheet.md`. Excluir los diseños de ambas versiones del faro.
