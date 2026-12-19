@@ -212,3 +212,10 @@ Medir antes de mirar: R14-R17 en `shorts/rodas_barro/checks.ts`, reutilizables.
 - (Elefantes de Metelo, revisor) **Un corte bajo el agua se lee si:** la lente está por debajo de la línea de agua, la cara de corte es casi transparente arriba y está a ~1 m de lo que enseña, el objeto está bien hundido (balsa cargada) y lo que pasa (subir, la boya) ocupa ≥ 8 % del cuadro y entra entero.
 - (Elefantes de Metelo) **Cielo de atardecer con degradado:** `uTintTop`/`uGrad` en cielo.ts (cálido abajo, azul en el cénit); teñir todo el cielo de naranja lo deja marrón y malva.
 - (Elefantes de Metelo) **El reloj del mar (`sea.update(t)`) también hace bucle:** en la última toma usar t = (f − N)/30 para que llegue a 0 en la costura; si no, la orilla salta entre el último fotograma y el primero (lo vio la tira del bucle, no los checks).
+
+## Las diez monedas · 19 de diciembre de 2026
+- **Nada que se construya por fotograma sin liberarse:** `disposeCharacter` solo libera la carta; sombreros y accesorios colgados del personaje se clonan de un prototipo (comparten geometría y material). Con fuga, la GPU se reinicia a los ~250 fotogramas (Context lost). Ver `shorts/diez_monedas/sombreros.ts`.
+- **Lo que debe leerse bajo agua transparente va en la pasada transparente** (`transparent = true`, `depthTest = false`, renderOrder alto): `renderOrder` no salta de la pasada opaca a la transparente.
+- **Objetos en mano fuera de la franja de subtítulos**: check por tramos de ≥ 8 f (los pasos de cámara se permiten). Ver `checks.ts`.
+- **Plantas de cámara con el set, no solo con el reparto**: árboles, faroles, juncos y mostradores se cruzaron en la lente en tres planos.
+- **Revisor de la animación en una ronda** con la hoja de 540 (1 de cada 24 f) más los fotogramas de cada palabra ancla.
