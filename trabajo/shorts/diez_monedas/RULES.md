@@ -14,3 +14,4 @@ R12. Noche azul y legible, nunca negra; la luz sale de fuentes visibles (antorch
 R13. El 9:16 es estrecho: |lado| ≤ 0,3 × profundidad para cada personaje.
 R14. Cuando la voz dice pueblo/ejército: ≥ 30 figuras en cuadro.
 R15. Columna de «me gusta» en un momento tranquilo (35-70 %), lado izquierdo libre.
+R16. (Nota del autor, 19-12-2026: el ambiente sonaba a «chhhh» todo el tiempo.) Ningún fondo continuo de ruido ancho: el agua es un gorgoteo grave (< 400 Hz) con burbujas y gotas sueltas; el fuego, chasquidos sueltos. Check en mezcla.py: siseo continuo > 1,5 kHz del ambiente ≤ −62 dBFS en los primeros 30 s.

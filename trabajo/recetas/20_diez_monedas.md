@@ -26,7 +26,8 @@ Fecha: 19 de diciembre de 2026 · Carpeta: shorts/diez_monedas/ · Duración: 61
 ## Sonido
 - Voz sin tocar; efectos sintetizados en los fotogramas del código (eventos.ts): pasos en agua, tabla o tierra según el suelo de cada pie, plof de cada moneda que entra en el agua, toc-toc del pescado seco, pinzas, rana, noria. La risa del comerciante son palmadas; el rumor son roces de aire, nunca voces.
 - Música original pulsada en escala miyako-bushi, −38,5 LUFS, en silencio en «Pues sí».
-- Archivo final −14,53 LUFS, pico −1,19 dBTP. `word_check` sobre el .mp4: 10 avisos; 8 son el reconocedor escribiendo cifras («cincuenta» → «50»); «Aunque» (f1753) y «río» (f1834) siguen dudosos con el fondo bajado 6 dB (duck.json), y «río» ya lo oía «rey» en la voz limpia.
+- **v2 (nota del autor: «chhhh» de fondo todo el tiempo):** el río era ruido de banda ancha (300-2400 Hz) más grillos de ruido; ahora es un gorgoteo grave (< 380 Hz) con burbujas y gotas sueltas y chasquidos graves del fuego. Siseo continuo > 1,5 kHz del ambiente: −39,4 → −70,4 dBFS (R16, check en mezcla.py).
+- Archivo final −14,53 LUFS, pico −1,22 dBTP. `word_check` sobre el .mp4: 8 avisos, todos del reconocedor escribiendo cifras («cincuenta» → «50»); «Aunque» y «río», que fallaban en v1, ya se entienden sin el siseo.
 - Columna de «me gusta» f778-882, en la calle del rumor (lado izquierdo libre).
 - `revisa_negros.py`: 3 fotogramas negros del reinicio de la GPU (1169, 1661, 1663), renderizados otra vez; quedan 19 avisos que son pasos de cámara junto a postes.
 

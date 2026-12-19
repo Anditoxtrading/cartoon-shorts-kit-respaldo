@@ -11,3 +11,4 @@
 - [Ejército = multitud](ejercito-multitud.md) — if the script says army/soldiers, ≥30 on screen in ranks; two sides in different colours
 - [Calidad de animación](calidad-animacion.md) — vertidos visibles, personajes vivos, cortes cuidados, ≥3 tomas épicas por corto
 - [Botón me gusta](boton-me-gusta.md) — columna de botones abajo a la izquierda a mitad del video, mini mascota ZUNARA saltando; sin pausa
+- [Ambiente sin siseo](ambiente-sin-siseo.md) — no "chhhh" beds: low gurgle + discrete drops; hiss > 1.5 kHz ≤ −62 dBFS

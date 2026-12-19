@@ -219,3 +219,4 @@ Medir antes de mirar: R14-R17 en `shorts/rodas_barro/checks.ts`, reutilizables.
 - **Objetos en mano fuera de la franja de subtítulos**: check por tramos de ≥ 8 f (los pasos de cámara se permiten). Ver `checks.ts`.
 - **Plantas de cámara con el set, no solo con el reparto**: árboles, faroles, juncos y mostradores se cruzaron en la lente en tres planos.
 - **Revisor de la animación en una ronda** con la hoja de 540 (1 de cada 24 f) más los fotogramas de cada palabra ancla.
+- (Diez monedas, nota del autor) **Nada de «chhhh» de fondo:** un ambiente hecho con ruido filtrado en banda ancha (río 300-2400 Hz, grillos de ruido) suena a siseo continuo. El agua se hace grave (ruido < 400 Hz que respira) con burbujas y gotas sueltas; los grillos, si los hay, tonales y a ratos. Check en `shorts/diez_monedas/mezcla.py` (R16): siseo continuo > 1,5 kHz del ambiente ≤ −62 dBFS (era −39,4).

@@ -29,16 +29,18 @@ def add(f, name, x, k, pan=0.0):
 t = np.arange(N) / sr
 def norm_(x): return x / (np.std(x) + 1e-9)
 night = per_sample([m == 'night' for m in modes]); roomM = per_sample([m == 'room' for m in modes]); day = per_sample([m == 'day' for m in modes]); under = per_sample([m == 'under' for m in modes])
-# ---- beds: the river at night (flowing water, crickets, a torch crackle), the room (a still room, the lamp), the day market (water, birds), under water (a hum)
-crackle = np.zeros(N)
-for i in r.integers(0, N, size=int(N / sr * 9)): crackle[i] = r.uniform(0.3, 1)
-crackle = fx.hp(np.convolve(crackle, np.exp(-np.arange(200) / 30), 'same'), 900)
+# ---- beds (R16: no continuous hiss): the river is a low soft gurgle (noise under 380 Hz, slowly swelling) plus single bubbles and drops,
+# the torches a few low pops; the room a still low hum; under water a low hum. No broadband "chhhh", no noise crickets.
+pops = np.zeros(N)
+for i in r.integers(0, N, size=int(N / sr * 3)): pops[i] = r.uniform(0.3, 1)
+pops = fx.lp(np.convolve(pops, np.exp(-np.arange(400) / 60), 'same'), 900)
 for j in (-1, 1):
-    flow = norm_(fx.bp(r.normal(size=N), 300, 2400) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.21 * t + j) ** 2))
-    cr = norm_(fx.bp(r.normal(size=N), 4300, 5200) * (np.sin(2 * np.pi * 26 * t + j) > 0.6) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.6 * t + 2 * j) ** 2))
-    stillr = norm_(fx.bp(r.normal(size=N), 200, 900))
+    gurgle = norm_(fx.lp(r.normal(size=N), 380, 4) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.17 * t + j) ** 2))
+    stillr = norm_(fx.lp(r.normal(size=N), 260, 4))
     hum = norm_(fx.lp(r.normal(size=N), 180) + 0.4 * np.sin(2 * np.pi * 70 * t + j))
-    lay(bed, 0, flow * (0.010 * night + 0.006 * day) + cr * (0.0035 * night + 0.0015 * roomM) + norm_(crackle) * (0.004 * night + 0.003 * roomM) + stillr * 0.002 * roomM + hum * 0.012 * under, 1, 0.5 * j)
+    lay(bed, 0, gurgle * (0.010 * night + 0.006 * day) + norm_(pops) * (0.0025 * night + 0.002 * roomM) + stillr * 0.002 * roomM + hum * 0.012 * under, 1, 0.5 * j)
+for f in range(12, F, 23):  # the river's single voices: a low bubble or a drop now and then (night and day)
+    if modes[f] in ('night', 'day') and r.random() < 0.55: add(f + r.uniform(0, 12), 'burbuja', fx.bubble(0.22, 220, 520), 0.004, r.uniform(-0.6, 0.6))
 for f in range(30, F, 37):  # birds over the day market, bubbles under the water
     if modes[f] == 'day' and r.random() < 0.8: add(f + r.uniform(0, 10), 'pájaro', fx.chirp(0.07, 2900, 3800), 0.004, r.uniform(-0.8, 0.8))
     if modes[f] == 'under': add(f + r.uniform(0, 10), 'burbuja', fx.bubble(0.3, 300, 900), 0.008, r.uniform(-0.6, 0.6))
@@ -117,6 +119,7 @@ music *= 10 ** ((-38.5 - integrated(music)) / 20)
 sfx *= 10 ** ((-30 - integrated(sfx)) / 20); bed *= 10 ** ((-36 - integrated(bed)) / 20)
 sfx = sfx * np.minimum(1, 0.2 / np.maximum(1e-6, np.abs(sfx)))
 back_ = sfx + bed + music
+HISS_SRC = bed.copy()
 duck = np.ones(N)
 for fc, g in json.loads((p / 'duck.json').read_text()) if (p / 'duck.json').exists() else []:
     i0, i1 = int((fc - 18) * 1600), int((fc + 18) * 1600); duck[max(0, i0):i1] = g
@@ -127,6 +130,11 @@ u = np.abs(m); m = np.sign(m) * np.where(u < 0.69, u, 0.69 + 0.131 * np.tanh((u 
 from scipy.ndimage import maximum_filter1d, uniform_filter1d
 over = signal.resample_poly(m, 4, 1, axis=-1); peak = np.max(np.abs(over).reshape(2, -1, 4), axis=(0, 2)); del over
 envl = np.minimum(1, 0.795 / np.maximum(maximum_filter1d(peak, 1705), 1e-5)); m *= uniform_filter1d(uniform_filter1d(envl, 741), 741)[None, :]
+g_final = None
 print('fondo', integrated(back_), 'musica', integrated(music), 'efectos', integrated(sfx), 'ambiente', integrated(bed), 'mezcla', integrated(m), true_peak(m), 'cues', len(cues), flush=True)
 assert np.all(np.isfinite(m)) and true_peak(m) < -0.95
+# R16 (user note 19-12-2026: the night bed sounded like a constant "chhhh"): the continuous bed above 1.5 kHz stays very low
+gain = 10 ** ((-14.45 - integrated(voice + back_)) / 20)
+hiss = fx.hp(HISS_SRC.mean(axis=0) * duck * gain, 1500, 4); hiss_db = 20 * np.log10(np.sqrt(np.mean(hiss[: 30 * sr] ** 2)) + 1e-12)
+print(f'siseo continuo > 1,5 kHz (primeros 30 s): {hiss_db:.1f} dBFS', 'PASS' if hiss_db <= -62 else 'FAIL', flush=True)
 write_wav(p / 'mix.wav', m); (p / 'cues.json').write_text(json.dumps(sorted(cues)), encoding='utf8')
